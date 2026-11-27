@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>José María López Sánchez — Robotics, Computer Vision &amp; AI</title>
+  <meta name="description" content="Portfolio de José María López Sánchez, estudiante de Ingeniería Electrónica, Robótica y Mecatrónica (UMA). ROS 2, visión por computador, sistemas embebidos y agentes de IA." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-name">José María López</span>
+        <span class="brand-loc">MÁLAGA · ES</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegación principal">
+        <a href="#projects" class="nav-link is-active" data-i18n="nav.projects">Proyectos</a>
+        <a href="#background" class="nav-link" data-i18n="nav.background">Formación</a>
+        <a href="#stack" class="nav-link" data-i18n="nav.stack">Stack</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-toggle" role="group" aria-label="Idioma">
+          <button type="button" class="lang-btn is-active" data-lang="es" aria-pressed="true">ES</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a href="#contact" class="btn btn-primary btn-sm header-contact" data-i18n="nav.contact">Contacto</a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="mobileDrawer">Menú</button>
+      </div>
+    </div>
+    <div class="mobile-drawer" id="mobileDrawer">
+      <div class="mobile-drawer-links">
+        <a href="#projects" class="nav-link" data-i18n="nav.projects">Proyectos</a>
+        <a href="#background" class="nav-link" data-i18n="nav.background">Formación</a>
+        <a href="#stack" class="nav-link" data-i18n="nav.stack">Stack</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contacto</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container">
+        <p class="eyebrow" data-i18n="hero.eyebrow">ROBOTICS &amp; MECHATRONICS ENGINEERING · ROS 2 · COMPUTER VISION · EMBEDDED · AI</p>
+        <h1 class="hero-title" data-i18n="hero.title">Robótica, visión por computador e inteligencia artificial.</h1>
+        <p class="hero-summary" data-i18n-html="hero.summary">
+          Soy <strong>José María López Sánchez</strong>, estudiante de 4.º de Ingeniería Electrónica, Robótica y Mecatrónica en la Universidad de Málaga.
+          Me muevo por un enfoque práctico (<em>learning by doing</em>), desarrollando proyectos personales en torno a la <strong>robótica (ROS 2), la visión por computador, los sistemas embebidos y los agentes de IA</strong>. Me interesa especialmente el <strong>control de procesos</strong> y automatizar cualquier tarea que pueda automatizarse.
+        </p>
+
+        <div class="hero-actions">
+          <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-primary" data-i18n="cta.email">Escribir correo</a>
+          <button type="button" class="btn btn-secondary copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
+          <div class="hero-links">
+            <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
+            <a href="https://www.linkedin.com/in/jos%C3%A9-mar%C3%ADa-l%C3%B3pez-s%C3%A1nchez-8003042b6/" target="_blank" rel="noopener noreferrer" class="mono-link">LinkedIn ↗</a>
+          </div>
+        </div>
+
+        <div class="profile-strip">
+          <div>
+            <p class="strip-label" data-i18n="strip.degree.label">Titulación</p>
+            <p class="strip-value" data-i18n="strip.degree.value">GIERM · 4.º curso</p>
+            <p class="strip-sub" data-i18n="strip.degree.sub">Universidad de Málaga (2023–2027)</p>
+          </div>
+          <div>
+            <p class="strip-label" data-i18n="strip.focus.label">Foco técnico</p>
+            <p class="strip-value">ROS 2 · Computer Vision</p>
+            <p class="strip-sub" data-i18n="strip.focus.sub">Agentes de IA · Control y Automatización</p>
+          </div>
+          <div>
+            <p class="strip-label" data-i18n="strip.tfg.label">TFG actual</p>
+            <p class="strip-value" data-i18n="strip.tfg.value">Robótica móvil e IA</p>
+            <p class="strip-sub" data-i18n="strip.tfg.sub">Visión por computador · En curso</p>
+          </div>
+          <div>
+            <p class="strip-label" data-i18n="strip.lang.label">Idiomas</p>
+            <p class="strip-value" data-i18n="strip.lang.value">Español · Inglés C1</p>
+            <p class="strip-sub">Cambridge C1 Advanced (CAE)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 01 / PROJECTS -->
+    <section id="projects" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="sec1.eyebrow">01 / PROYECTOS</p>
+            <h2 class="section-title" data-i18n="sec1.title">Robótica, sistemas embebidos e IA aplicada</h2>
+            <p class="section-lead" data-i18n="sec1.lead">
+              Trabajo actual del TFG, proyectos principales en ROS 2 y agentes de IA, y desarrollos previos en electrónica y control.
+            </p>
+          </div>
+        </div>
+
+        <!-- TFG CARD -->
+        <article class="tfg-card">
+          <div class="tfg-top">
+            <div>
+              <p class="card-kicker" data-i18n="tfg.kicker">TRABAJO DE FIN DE GRADO · UNIVERSIDAD DE MÁLAGA · 2026–2027</p>
+              <h3 class="card-title" data-i18n="tfg.title">Robótica móvil, visión por computador e inteligencia artificial</h3>
+              <p class="card-desc" data-i18n="tfg.desc">
+                Proyecto de fin de grado actualmente en desarrollo dentro del Grado en Ingeniería Electrónica, Robótica y Mecatrónica (GIERM), centrado en integrar percepción visual y modelos de inteligencia artificial en sistemas de robótica móvil.
+              </p>
+            </div>
+            <span class="status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span data-i18n="tfg.status">En curso</span>
+            </span>
+          </div>
+          <div class="tag-row">
+            <span class="tag" data-i18n="tfg.t1">Robótica móvil</span>
+            <span class="tag">Computer Vision</span>
+            <span class="tag" data-i18n="tfg.t3">Inteligencia Artificial</span>
+            <span class="tag">ROS 2</span>
+            <span class="tag">Python / C++</span>
+          </div>
+        </article>
+
+        <!-- CORE PROJECTS (ROBOTICS, PERCEPTION, AI AGENTS) -->
+        <div class="project-stack">
+          <!-- STUDY SKILLS -->
+          <article class="project-card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p4.kicker">AGENTES DE IA · OPEN SOURCE · 2026</p>
+                <h3 class="card-title" data-i18n="p4.title">Study Skills — Sistema de aprendizaje en bucle cerrado para agentes de IA</h3>
+                <p class="card-desc" data-i18n="p4.desc">
+                  Conjunto open-source de cuatro skills en formato estándar SKILL.md compatibles con cualquier agente (Antigravity, Claude Code, Codex, Cursor) para estudiar asignaturas técnicas desde PDFs reales con recuperación activa, verificación visual y memoria de errores.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/study-skills" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title">/teach + /visualize</h4>
+                <p class="col-text" data-i18n="p4.c1.d">Mapeo de frontera por búsqueda binaria, grafos de dependencias en Mermaid y gráficos verificados visualmente (Python/SVG) antes de entregarse.</p>
+              </div>
+              <div>
+                <h4 class="col-title">/practice</h4>
+                <p class="col-text" data-i18n="p4.c2.d">Entrenamiento nivel examen sin pistas: 5 arquetipos, tipo test simétrico, calibración de confianza y modo mini-simulacro o código con tests.</p>
+              </div>
+              <div>
+                <h4 class="col-title">/distill</h4>
+                <p class="col-text" data-i18n="p4.c3.d">Cierre Feynman de 30 s que comprime la sesión en notas Markdown con fechas de repaso espaciado y registro [ACTIVA]/[SUPERADA] de errores reales.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">Agent Skills</span>
+              <span class="tag">Antigravity</span>
+              <span class="tag">Claude Code</span>
+              <span class="tag">SKILL.md</span>
+              <span class="tag">Python / Mermaid</span>
+              <span class="tag">MIT License</span>
+            </div>
+          </article>
+
+          <!-- ROS 2 SAFETY NODE -->
+          <article class="project-card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p2.kicker">ROBÓTICA · ROS 2 JAZZY · C++ · 2026</p>
+                <h3 class="card-title" data-i18n="p2.title">Freno de emergencia autónomo y feedback háptico para TurtleBot3</h3>
+                <p class="card-desc" data-i18n="p2.desc">
+                  Nodo supervisor en C++ para ROS 2 que monitoriza un TurtleBot3 teleoperado con mando físico de PS4 en Gazebo, detiene el robot ante colisión inminente y devuelve retroalimentación háptica por USB.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/freno-emergencia-feedback-ros2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p2.c1.t">Procesamiento LiDAR</h4>
+                <p class="col-text" data-i18n-html="p2.c1.d">Suscripción asíncrona a <code>/scan</code> (<code>LaserScan</code>) filtrando únicamente el cono frontal para estimar distancia de impacto sin falsos positivos laterales.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p2.c2.t">Override sobre /cmd_vel</h4>
+                <p class="col-text" data-i18n-html="p2.c2.d">Intercepción de la teleoperación (<code>/mando_vel</code> → <code>/cmd_vel</code>) frenando de forma autónoma cuando la distancia frontal baja de 0.5 m.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p2.c3.t">Histéresis háptica PS4</h4>
+                <p class="col-text" data-i18n="p2.c3.d">Máquina de estados para gobernar la vibración del mando físico evitando la saturación del bus USB cuando el robot oscila en el umbral.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">C++</span>
+              <span class="tag">Gazebo</span>
+              <span class="tag">TurtleBot3</span>
+              <span class="tag">LiDAR</span>
+              <span class="tag">Force Feedback</span>
+            </div>
+          </article>
+
+          <!-- 3D LIDAR SCANNER -->
+          <article class="project-card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p3.kicker">PERCEPCIÓN 3D · MICRO-ROS · ESP32 · 2026</p>
+                <h3 class="card-title" data-i18n="p3.title">Escáner LiDAR 3D desde sensor ToF 1D con ESP32 y ROS 2</h3>
+                <p class="card-desc" data-i18n="p3.desc">
+                  Escáner espacial 3D construido con un sensor láser infrarrojo VL53L0X sobre un sistema Pan &amp; Tilt de dos servos controlado por ESP32, integrado de forma inalámbrica con ROS 2 Jazzy y RViz2.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://www.linkedin.com/in/jos%C3%A9-mar%C3%ADa-l%C3%B3pez-s%C3%A1nchez-8003042b6/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
+              </div>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p3.c1.t">Barrido Pan &amp; Tilt</h4>
+                <p class="col-text" data-i18n-html="p3.c1.d">Sensor <code>VL53L0X</code> (Time-of-Flight 1D) sobre dos servos <code>SG90</code> gestionados por un ESP32 a batería para barrer acimut y elevación.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p3.c2.t">micro-ROS sobre UDP</h4>
+                <p class="col-text" data-i18n="p3.c2.d">Envío inalámbrico de telemetría angular y rangos de distancia mediante micro-ROS sobre UDP hacia ROS 2 Jazzy en WSL.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p3.c3.t">Nube PointCloud2</h4>
+                <p class="col-text" data-i18n-html="p3.c3.d">Nodo Python que proyecta coordenadas esféricas a <code>PointCloud2</code> en <code>RViz2</code>, incluyendo análisis de reflectancia en superficies negro mate.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">micro-ROS</span>
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">ESP32</span>
+              <span class="tag">VL53L0X</span>
+              <span class="tag">Python</span>
+              <span class="tag">RViz2</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- SECONDARY COMPACT 2x2 GRID -->
+        <div class="subhead-row">
+          <p class="subhead-label" data-i18n="sec1.other">OTROS PROYECTOS Y PRÁCTICAS TÉCNICAS</p>
+        </div>
+
+        <div class="compact-grid">
+          <article class="compact-card">
+            <div>
+              <div class="compact-head">
+                <p class="card-kicker" style="margin:0;">IOT · ESP32 · LVGL</p>
+                <a href="https://github.com/chema282/Pomodoro-IoT-ESP32" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
+              </div>
+              <h3 class="compact-title" data-i18n="g2.title">Temporizador Pomodoro IoT en ESP32</h3>
+              <p class="compact-text" data-i18n-html="g2.desc">
+                Dispositivo físico sobre placa <code>ESP32-2432S028R</code> con TFT táctil de 2.8" y buzzer pasivo. Interfaz en C++ con SquareLine Studio y <code>LVGL</code> y registro automático por Wi-Fi a Google Sheets mediante Apps Script.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">ESP32</span>
+              <span class="tag">LVGL</span>
+              <span class="tag">C++</span>
+              <span class="tag">Apps Script</span>
+            </div>
+          </article>
+
+          <article class="compact-card">
+            <div>
+              <p class="card-kicker" data-i18n="g0.kicker">CONTROL DIGITAL · ESP32 · UMA</p>
+              <h3 class="compact-title" data-i18n="g0.title">Control PID discreto de posición y velocidad en ESP32</h3>
+              <p class="compact-text" data-i18n-html="g0.desc">
+                Implementación en C++ sobre motor DC con encoder Hall 4× (900 CPR) y <code>hw_timer_t</code> a 100 Hz. Comparativa experimental con MATLAB PID Tuner desarrollando un PID propio con derivada sobre la medida y filtro paso bajo.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">ESP32</span>
+              <span class="tag">C++</span>
+              <span class="tag">Control PID</span>
+              <span class="tag">MATLAB</span>
+            </div>
+          </article>
+
+          <article class="compact-card">
+            <div>
+              <p class="card-kicker" data-i18n="g1.kicker">ROBÓTICA INDUSTRIAL · UMA</p>
+              <h3 class="compact-title" data-i18n="g1.title">Paletizado dinámico en ABB RobotStudio</h3>
+              <p class="compact-text" data-i18n-html="g1.desc">
+                Programación en <code>RAPID</code> sobre <code>ABB IRB 1090</code> con cálculo paramétrico de <code>robtarget</code> (<code>OrientZYX</code>, <code>RelTool</code>), consigna desde FlexPendant y lógica de estación para construir o desmontar niveles.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">ABB RobotStudio</span>
+              <span class="tag">RAPID</span>
+              <span class="tag">IRB 1090</span>
+            </div>
+          </article>
+
+          <article class="compact-card">
+            <div>
+              <div class="compact-head">
+                <p class="card-kicker" style="margin:0;">HARDWARE · PCB</p>
+                <a href="https://github.com/chema282/Llavero-PCB" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
+              </div>
+              <h3 class="compact-title" data-i18n="g3.title">Diseño y fabricación de PCB SMD en KiCad</h3>
+              <p class="compact-text" data-i18n="g3.desc">
+                Primera placa electrónica diseñada de cero en KiCad y fabricada en JLCPCB: esquemático, enrutado SMD (LEDs 1206, pulsador KMR2, soporte CR2032), serigrafía personalizada y archivos Gerbers.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">KiCad</span>
+              <span class="tag">SMD</span>
+              <span class="tag">Gerbers</span>
+              <span class="tag">JLCPCB</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 02 / EDUCATION & CERTIFICATIONS -->
+    <section id="background" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="sec3.eyebrow">02 / FORMACIÓN Y CERTIFICACIONES</p>
+            <h2 class="section-title" data-i18n="sec3.title">Base académica y credenciales</h2>
+          </div>
+        </div>
+
+        <div class="bg-grid">
+          <div class="edu-card">
+            <p class="edu-dates">2023 – 2027 · MÁLAGA, ESPAÑA</p>
+            <h3 class="edu-school">Universidad de Málaga</h3>
+            <p class="edu-degree" data-i18n="edu.degree">Grado en Ingeniería Electrónica, Robótica y Mecatrónica (GIERM)</p>
+            <p class="edu-note" data-i18n="edu.note">
+              4.º curso en la Escuela de Ingenierías Industriales. Especializándome a través de proyectos propios y TFG en la intersección entre robótica, visión por computador, sistemas embebidos e inteligencia artificial.
+            </p>
+            <div class="lang-box">
+              <div>
+                <p class="strip-label" data-i18n="lang.es.l">Español</p>
+                <p class="strip-value" data-i18n="lang.es.v">Nativo</p>
+              </div>
+              <div>
+                <p class="strip-label" data-i18n="lang.en.l">Inglés</p>
+                <p class="strip-value">C1 Advanced (CAE)</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="cert-list">
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">Build Agent Skills with Google</h4>
+                <p class="cert-meta">Google · ID 29930974</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">NOV 2026</span>
+                <a href="https://www.skills.google/public_profiles/e3571c09-a796-4d67-acf5-b5245d0f0d3d/badges/29930974" target="_blank" rel="noopener noreferrer" class="mono-link" data-i18n="cert.view">Ver ↗</a>
+              </div>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">C1 Advanced (CAE)</h4>
+                <p class="cert-meta">Cambridge English · ID B8545936</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">JUN 2022</span>
+              </div>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">Altium Education Course</h4>
+                <p class="cert-meta">Altium Designer · ID cert_960t48ds</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">JUL 2026</span>
+              </div>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">Introduction to IoT</h4>
+                <p class="cert-meta">Cisco Networking Academy</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">FEB 2026</span>
+                <a href="https://www.credly.com/badges/2ddbe98b-2d41-47ed-9155-c456f9489070/linked_in_profile" target="_blank" rel="noopener noreferrer" class="mono-link" data-i18n="cert.view">Ver ↗</a>
+              </div>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">Simulink Onramp</h4>
+                <p class="cert-meta">MathWorks</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">FEB 2026</span>
+                <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=e8c20b75-95c3-4419-9937-71a75b0fa4fc" target="_blank" rel="noopener noreferrer" class="mono-link" data-i18n="cert.view">Ver ↗</a>
+              </div>
+            </div>
+
+            <div class="cert-row">
+              <div>
+                <h4 class="cert-name">MATLAB Onramp</h4>
+                <p class="cert-meta">MathWorks</p>
+              </div>
+              <div class="cert-right">
+                <span class="cert-date">FEB 2026</span>
+                <a href="https://matlabacademy.mathworks.com/progress/share/certificate.html?id=68699ea2-e074-44e8-8b87-0fde4e7f3320" target="_blank" rel="noopener noreferrer" class="mono-link" data-i18n="cert.view">Ver ↗</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 / TECHNICAL STACK -->
+    <section id="stack" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="eyebrow" data-i18n="sec4.eyebrow">03 / STACK TÉCNICO</p>
+            <h2 class="section-title" data-i18n="sec4.title">Herramientas y tecnologías</h2>
+          </div>
+        </div>
+
+        <div class="stack-table">
+          <div class="stack-row">
+            <p class="stack-cat" data-i18n="st.c1">Robótica y percepción</p>
+            <p class="stack-items">
+              ROS 2 (Jazzy)<span class="stack-sep">/</span>micro-ROS<span class="stack-sep">/</span>Gazebo<span class="stack-sep">/</span>RViz2<span class="stack-sep">/</span>Computer Vision<span class="stack-sep">/</span>ABB RobotStudio (RAPID)
+            </p>
+          </div>
+          <div class="stack-row">
+            <p class="stack-cat" data-i18n="st.c2">IA y agentes</p>
+            <p class="stack-items">
+              Agent Skills (SKILL.md)<span class="stack-sep">/</span>Flujos con agentes de IA<span class="stack-sep">/</span>Python<span class="stack-sep">/</span>Antigravity<span class="stack-sep">/</span>Claude Code
+            </p>
+          </div>
+          <div class="stack-row">
+            <p class="stack-cat" data-i18n="st.c3">Embebidos y control</p>
+            <p class="stack-items">
+              ESP32<span class="stack-sep">/</span>C / C++<span class="stack-sep">/</span>Control PID discreto<span class="stack-sep">/</span>FreeRTOS<span class="stack-sep">/</span>LVGL &amp; SquareLine<span class="stack-sep">/</span>MATLAB &amp; Simulink
+            </p>
+          </div>
+          <div class="stack-row">
+            <p class="stack-cat" data-i18n="st.c4">Hardware e infraestructura</p>
+            <p class="stack-items">
+              KiCad<span class="stack-sep">/</span>Altium Designer<span class="stack-sep">/</span>Linux / WSL<span class="stack-sep">/</span>Git &amp; GitHub<span class="stack-sep">/</span>MQTT &amp; Node-RED<span class="stack-sep">/</span>Beckhoff TwinCAT
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- CONTACT FOOTER -->
+  <footer id="contact" class="site-footer">
+    <div class="container">
+      <p class="footer-eyebrow" data-i18n="ft.eyebrow">CONTACTO</p>
+      <h2 class="footer-title" data-i18n="ft.title">Hablemos de robótica, automatización o IA.</h2>
+      <p class="footer-text" data-i18n="ft.text">
+        Si te interesa alguno de los proyectos, quieres comentar ideas sobre robótica y agentes de IA o conectar, puedes escribirme por correo o LinkedIn.
+      </p>
+
+      <div class="footer-actions">
+        <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-inverse" data-i18n="cta.email">Escribir correo</a>
+        <button type="button" class="btn btn-inverse-ghost copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
+        <a href="https://www.linkedin.com/in/jos%C3%A9-mar%C3%ADa-l%C3%B3pez-s%C3%A1nchez-8003042b6/" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">LinkedIn ↗</a>
+        <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">GitHub ↗</a>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 José María López Sánchez · Málaga</span>
+        <div class="footer-links">
+          <a href="mailto:josemarialopezsanchez23@gmail.com">josemarialopezsanchez23@gmail.com</a>
+          <a href="#top" data-i18n="ft.top">Subir ↑</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
