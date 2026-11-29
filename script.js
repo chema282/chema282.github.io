@@ -80,8 +80,8 @@
       "st.c3": "Embedded & control",
       "st.c4": "Hardware & infrastructure",
       "ft.eyebrow": "CONTACT",
-      "ft.title": "Let's talk robotics, automation, or AI.",
-      "ft.text": "If any project caught your attention or you want to exchange ideas on robotics and AI agents, feel free to reach out by email or LinkedIn.",
+      "ft.title": "Open to new opportunities.",
+      "ft.text": "If you work on robotics, computer vision, or automation and want to discuss a project, reach out by email or LinkedIn.",
       "ft.top": "Back to top ↑"
     }
   };
