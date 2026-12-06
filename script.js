@@ -2,86 +2,112 @@
   const I18N = {
     en: {
       "nav.projects": "Projects",
-      "nav.background": "Education",
       "nav.stack": "Stack",
+      "nav.background": "Education",
       "nav.contact": "Contact",
-      "hero.eyebrow": "ROBOTICS & MECHATRONICS ENGINEERING · ROS 2 · COMPUTER VISION · EMBEDDED · AI",
+      "nav.menu": "Menu",
+
+      "hero.eyebrow": "ROBOTICS & EMBEDDED SYSTEMS ENGINEERING · ROS 2 · C++ · LINUX · RTOS · OT/IIOT",
       "hero.title": "I build systems that perceive, decide, and act.",
-      "hero.summary": "4th-year Electronics, Robotics &amp; Mechatronics Engineering student at the University of Málaga. I aim to research and work at the <strong>intersection of robotics and artificial intelligence</strong> —computer vision, ROS 2, embedded systems, and agents— with a strong interest in <strong>process control</strong> and automating any task that can be automated.",
+      "hero.summary": "Final-year Electronics, Robotics &amp; Mechatronics Engineering student at the University of Málaga. Focused on designing, integrating, and deploying real-world <strong>robotics software (ROS 2 / C++)</strong>, <strong>embedded systems (ESP32 / FreeRTOS / Linux)</strong>, and <strong>applied perception &amp; AI</strong> from first principles. Open to <strong>Junior Robotics / Embedded Systems Engineer</strong> roles and engineering internships.",
       "cta.email": "Email me",
       "cta.copy": "Copy email",
+
       "strip.degree.label": "Degree",
       "strip.degree.value": "B.Sc. Robotics & Mechatronics",
       "strip.degree.sub": "University of Málaga (2023–2027)",
       "strip.focus.label": "Focus",
-      "strip.focus.value": "Perception, Control & Autonomy",
-      "strip.focus.sub": "ROS 2 · Vision · Agents · Automation",
+      "strip.focus.value": "Robotics, Embedded & Control",
+      "strip.focus.sub": "ROS 2 · C++ · Linux · RTOS · OT",
       "strip.tfg.label": "Current thesis",
-      "strip.tfg.value": "Mobile Robotics & AI",
-      "strip.tfg.sub": "Computer Vision · In progress",
+      "strip.tfg.value": "Contextual Navigation (MAPIR)",
+      "strip.tfg.sub": "Sancho Robot · Nav2 · BT.CPP · AI",
       "strip.lang.label": "Languages",
       "strip.lang.value": "Spanish · English C1",
-      "sec1.eyebrow": "01 / PROJECTS",
-      "sec1.title": "Robotics, embedded systems, and applied AI",
-      "sec1.lead": "Current bachelor's thesis, core builds in ROS 2 and AI agents, plus earlier electronics and control work.",
-      "tfg.kicker": "BACHELOR'S THESIS (TFG) · UNIVERSITY OF MÁLAGA · 2026–2027",
-      "tfg.title": "Mobile robotics, computer vision, and artificial intelligence",
-      "tfg.desc": "Undergraduate thesis currently underway in Electronics, Robotics & Mechatronics Engineering (GIERM), focused on integrating visual perception and AI models into mobile robotics.",
+
+      "sec1.eyebrow": "01 / FEATURED PROJECTS",
+      "sec1.title": "Robotics, embedded systems, and control",
+      "sec1.lead": "ROS 2 navigation architectures, 3D perception with micro-ROS, C++ safety supervision, and deterministic microcontroller PID control.",
+
+      "tfg.kicker": "BACHELOR'S THESIS (TFG) · MAPIR LAB (UMA) · 2026–2027",
+      "tfg.title": "Bachelor's Thesis — Contextual Robot Navigation with Behavior Trees & AI",
+      "tfg.desc": "Contextual navigation architecture developed on the real Sancho mobile robot at the MAPIR research group (UMA), combining classical ROS 2 Jazzy planning with semantic perception and AI for real-world environments.",
       "tfg.status": "In progress",
-      "tfg.t1": "Mobile Robotics",
-      "tfg.t3": "Artificial Intelligence",
-      "p4.kicker": "AI AGENTS · OPEN SOURCE · 2026",
-      "p4.title": "Study Skills — Closed-Loop Learning & Co-Coding System for AI Agents",
-      "p4.desc": "Open-source suite of six standard SKILL.md agent skills compatible with any agent (Antigravity, Claude Code, Codex, Cursor) to study technical subjects with active recall and co-write code while building genuine engineering judgment.",
-      "p4.c1.d": "Binary-search knowledge frontier mapping, Mermaid dependency graphs, and visually verified Python/SVG diagrams before delivery.",
-      "p4.c2.d": "Cue-free exam training, 30-second Feynman recall, Markdown notes with spaced-repetition dates, and [ACTIVE]/[RESOLVED] mistake tracking.",
-      "p4.c3.d": "Guided co-coding (design trade-offs, TODO(human) blocks, hypothesis-driven debugging) plus senior git diff audits and technical defense drills.",
-      "p2.kicker": "ROBOTICS · ROS 2 JAZZY · C++ · 2026",
-      "p2.title": "Autonomous Emergency Brake & Haptic Feedback for TurtleBot3",
-      "p2.desc": "C++ supervisor safety node in ROS 2 monitoring a TurtleBot3 teleoperated via a physical PS4 controller in Gazebo, stopping the robot before collision and sending USB haptic feedback.",
-      "p2.c1.t": "LiDAR front-cone filtering",
-      "p2.c1.d": "Asynchronous <code>/scan</code> (<code>LaserScan</code>) processing isolating the forward cone to compute obstacle distance without lateral false triggers.",
-      "p2.c2.t": "Autonomous /cmd_vel override",
-      "p2.c2.d": "Intercepts teleoperation commands (<code>/mando_vel</code> → <code>/cmd_vel</code>) and stops the robot autonomously whenever frontal clearance drops below 0.5 m.",
-      "p2.c3.t": "PS4 haptic hysteresis",
-      "p2.c3.d": "State machine governing Force Feedback rumble on the physical controller to avoid USB bus saturation near the distance threshold.",
-      "p3.kicker": "3D PERCEPTION · MICRO-ROS · ESP32 · 2026",
-      "p3.title": "1D Time-of-Flight Sensor to 3D LiDAR Scanner (ESP32 & ROS 2)",
-      "p3.desc": "Low-cost 3D spatial scanner built from a VL53L0X infrared Time-of-Flight sensor mounted on a dual-servo Pan & Tilt rig under ESP32, integrated wirelessly with ROS 2 Jazzy and RViz2.",
-      "p3.c1.t": "Pan & Tilt scanning",
-      "p3.c1.d": "<code>VL53L0X</code> Time-of-Flight sensor actuated by two <code>SG90</code> servos on a battery-powered ESP32 sweeping azimuth and elevation.",
-      "p3.c2.t": "micro-ROS over UDP",
-      "p3.c2.d": "Wireless streaming of angular telemetry and range measurements via micro-ROS over UDP into ROS 2 Jazzy on WSL.",
-      "p3.c3.t": "PointCloud2 cloud",
-      "p3.c3.d": "Python ROS 2 node projecting spherical readings into <code>PointCloud2</code> in <code>RViz2</code>, including reflectance analysis on matte black surfaces.",
-      "sec1.other": "OTHER PROJECTS & LAB WORK",
-      "g2.title": "ESP32 IoT Pomodoro Timer",
-      "g2.desc": "Physical timer on an <code>ESP32-2432S028R</code> 2.8\" touch TFT board with passive buzzer. C++ UI designed in SquareLine Studio with <code>LVGL</code> and automatic Wi-Fi logging to Google Sheets via Apps Script.",
-      "g0.kicker": "DIGITAL CONTROL · ESP32 · UMA",
-      "g0.title": "Discrete Position & Velocity PID Control on ESP32",
-      "g0.desc": "C++ implementation on a DC motor with 4× Hall encoder (900 CPR) and deterministic 100 Hz <code>hw_timer_t</code> loop. Experimental benchmark using MATLAB PID Tuner with derivative-on-measurement and low-pass filtering.",
-      "g1.kicker": "INDUSTRIAL ROBOTICS · UMA",
-      "g1.title": "Dynamic Palletizing Cell in ABB RobotStudio",
-      "g1.desc": "Modular <code>RAPID</code> programming on an <code>ABB IRB 1090</code> with parametric <code>robtarget</code> generation (<code>OrientZYX</code>, <code>RelTool</code>), FlexPendant input, and station logic to build or disassemble levels.",
-      "g3.title": "SMD PCB Design & Fabrication in KiCad",
-      "g3.desc": "First custom PCB designed from scratch in KiCad and fabricated at JLCPCB: schematic capture, compact SMD layout (1206 LEDs, KMR2 switch, CR2032 holder), custom silkscreen, and Gerber output.",
-      "sec3.eyebrow": "02 / EDUCATION & CERTIFICATIONS",
-      "sec3.title": "Academic foundation and credentials",
+      "tfg.c1.t": "Real Sancho Platform (MAPIR)",
+      "tfg.c1.d": "Development and integration on the real <strong>Sancho</strong> mobile robot at the <strong>MAPIR lab (UMA)</strong>, validated in simulation using <code>Gazebo Harmonic</code>.",
+      "tfg.c2.t": "Planning & Behavior Trees",
+      "tfg.c2.d": "Deterministic task orchestration and fault recovery integrating <code>ROS 2 Jazzy</code>, <code>Nav2</code>, <code>BehaviorTree.CPP v4</code>, and live inspection in <code>Groot2</code>.",
+      "tfg.c3.t": "Semantic Perception & AI",
+      "tfg.c3.d": "Integration of computer vision models (<code>YOLO</code> and <code>LVLMs</code>) inside deterministic behavior trees for robust decision-making in real environments.",
+
+      "p2.kicker": "3D PERCEPTION · MICRO-ROS · ESP32 · 2026",
+      "p2.title": "Low-Cost 3D LiDAR Scanner with micro-ROS",
+      "p2.desc": "Low-cost 3D spatial scanner built from a VL53L0X infrared Time-of-Flight sensor mounted on a dual-servo Pan & Tilt mechanism driven by an ESP32, integrated wirelessly with ROS 2 Jazzy on Linux (Ubuntu 24.04) and RViz2.",
+      "p2.c1.t": "Pan & Tilt scanning",
+      "p2.c1.d": "<code>VL53L0X</code> Time-of-Flight sensor actuated by two <code>SG90</code> servos on a battery-powered ESP32 sweeping azimuth and elevation.",
+      "p2.c2.t": "micro-ROS over UDP",
+      "p2.c2.d": "Wireless streaming of angular telemetry and range measurements via micro-ROS over UDP into ROS 2 Jazzy on Linux (Ubuntu 24.04).",
+      "p2.c3.t": "PointCloud2 cloud",
+      "p2.c3.d": "Python ROS 2 node projecting spherical readings into <code>PointCloud2</code> in <code>RViz2</code>, including reflectance analysis on matte black surfaces.",
+
+      "p3.kicker": "ROBOTICS · ROS 2 JAZZY · C++ · 2026",
+      "p3.title": "Haptic Safety Supervisor — TurtleBot3",
+      "p3.desc": "C++ supervisor safety node in ROS 2 monitoring a TurtleBot3 teleoperated via a physical PS4 controller in Gazebo, stopping the robot before collision and sending USB haptic feedback.",
+      "p3.c1.t": "LiDAR front-cone filtering",
+      "p3.c1.d": "Asynchronous <code>/scan</code> (<code>LaserScan</code>) processing isolating the forward cone to compute obstacle distance without lateral false triggers.",
+      "p3.c2.t": "Autonomous /cmd_vel override",
+      "p3.c2.d": "Intercepts teleoperation commands (<code>/mando_vel</code> → <code>/cmd_vel</code>) and stops the robot autonomously whenever frontal clearance drops below 0.5 m.",
+      "p3.c3.t": "PS4 haptic hysteresis",
+      "p3.c3.d": "State machine governing Force Feedback rumble on the physical controller to avoid USB bus saturation near the distance threshold.",
+
+      "p4.kicker": "DIGITAL CONTROL · ESP32 · C++ · UMA",
+      "p4.title": "Discrete Velocity PID Controller — ESP32",
+      "p4.desc": "Discrete PID controller designed and implemented from first principles in C++ on an ESP32 for a DC motor with a 4× Hall encoder, executed in a deterministic hardware-timer loop and validated against MATLAB/Simulink.",
+      "p4.c1.t": "4× Hall Encoder (900 CPR)",
+      "p4.c1.d": "Quadrature decoding via external hardware interrupts (<code>ISR</code>) to measure angular velocity with high resolution and zero missed edges.",
+      "p4.c2.t": "Deterministic 100 Hz Loop",
+      "p4.c2.d": "Hard-timed 100 Hz sampling via <code>hw_timer_t</code> with derivative-on-measurement and low-pass filtering to suppress setpoint kick and noise.",
+      "p4.c3.t": "MATLAB / Simulink Validation",
+      "p4.c3.d": "Experimental plant identification, discrete controller tuning in MATLAB/Simulink, and direct step-response benchmarking against the real ESP32 loop.",
+      "p4.t3": "PID Control",
+
+      "sec2.eyebrow": "02 / OTHER PROJECTS",
+      "sec2.title": "Industrial automation, hardware, and engineering tooling",
+
+      "g1.kicker": "OT/IIOT AUTOMATION · SCADA · UMA",
+      "g1.title": "Industrial SCADA System (Continuous Distillation Plant)",
+      "g1.desc": "OT/IIoT architecture connecting a <strong>Beckhoff TwinCAT 3</strong> controller to an <strong>Ignition Perspective</strong> SCADA interface over industrial <code>OPC UA</code> for process variable monitoring, alarm handling, and plant control.",
+
+      "g2.kicker": "INDUSTRIAL ROBOTICS · UMA",
+      "g2.title": "Industrial Palletizing — ABB RobotStudio",
+      "g2.desc": "Modular <code>RAPID</code> programming on an <code>ABB IRB 1090</code> with parametric <code>robtarget</code> generation (<code>OrientZYX</code>, <code>RelTool</code>), FlexPendant input, and station logic to build or disassemble levels.",
+
+      "g3.title": "Custom SMD PCB Design & Manufacturing — KiCad",
+      "g3.desc": "End-to-end custom PCB designed from scratch in KiCad and fabricated at JLCPCB: full workflow from schematic capture and compact SMD layout (1206 LEDs, KMR2 switch, CR2032 holder) to custom silkscreen and Gerber output.",
+
+      "g4.kicker": "CONTEXT ENGINEERING · OPEN SOURCE",
+      "g4.title": "Study Skills — AI Agent Study Workflows",
+      "g4.desc": "Open-source suite of <code>SKILL.md</code> agent workflows focused on context engineering and quality control against blind \"vibe coding\": trade-off-driven design, <code>TODO(human)</code> blocks, <code>git diff</code> audits, and technical defense drills.",
+
+      "sec3.eyebrow": "03 / TECHNICAL STACK",
+      "sec3.title": "Tools and technologies",
+      "st.c1": "Robotics & perception",
+      "st.c2": "Languages & embedded systems",
+      "st.c3": "Industrial automation & OT/IIoT",
+
+      "sec4.eyebrow": "04 / EDUCATION & CERTIFICATIONS",
+      "sec4.title": "Academic foundation and credentials",
+      "edu.dates": "2023 – 2027 · MÁLAGA, SPAIN",
       "edu.degree": "B.Sc. in Electronics, Robotics & Mechatronics Engineering (GIERM)",
-      "edu.note": "4th-year student at the School of Industrial Engineering. Focusing through personal builds and my bachelor's thesis on the intersection of robotics, computer vision, embedded systems, and AI.",
+      "edu.note": "Final-year student at the School of Industrial Engineering. Focused on robotics engineering, C++/Linux/RTOS embedded systems, applied perception, and industrial automation.",
       "lang.es.l": "Spanish",
       "lang.es.v": "Native",
       "lang.en.l": "English",
       "cert.view": "Verify ↗",
-      "sec4.eyebrow": "03 / TECHNICAL STACK",
-      "sec4.title": "Tools and technologies",
-      "st.c1": "Robotics & perception",
-      "st.c2": "AI & agents",
-      "st.c3": "Embedded & control",
-      "st.c4": "Hardware & infrastructure",
+
       "ft.eyebrow": "CONTACT",
-      "ft.title": "Open to new opportunities.",
-      "ft.text": "If you work on robotics, computer vision, or automation and want to discuss a project, reach out by email or LinkedIn.",
+      "ft.title": "Open to engineering opportunities.",
+      "ft.text": "Looking for Junior Robotics / Embedded Systems Engineer roles or engineering internships. If you work in robotics, embedded systems, or industrial automation, reach out by email or LinkedIn.",
       "ft.top": "Back to top ↑"
     }
   };
@@ -157,7 +183,13 @@
   }
 
   const navLinks = document.querySelectorAll(".nav-links .nav-link");
-  const sections = ["projects", "background", "stack"]
+  const sectionToNav = {
+    projects: "#projects",
+    "other-projects": "#projects",
+    stack: "#stack",
+    background: "#background"
+  };
+  const sections = Object.keys(sectionToNav)
     .map((id) => document.getElementById(id))
     .filter(Boolean);
 
@@ -166,8 +198,9 @@
       (entries) => {
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
+            const targetHref = sectionToNav[entry.target.id];
             navLinks.forEach((link) => {
-              link.classList.toggle("is-active", link.getAttribute("href") === `#${entry.target.id}`);
+              link.classList.toggle("is-active", link.getAttribute("href") === targetHref);
             });
           }
         });
