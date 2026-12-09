@@ -56,6 +56,7 @@
         <div class="hero-actions">
           <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-primary" data-i18n="cta.email">Escribir correo</a>
           <button type="button" class="btn btn-secondary copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
+          <a href="assets/cv/JoseMariaLopez_CV_ES.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
           <div class="hero-links">
             <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/jos%C3%A9-mar%C3%ADa-l%C3%B3pez-s%C3%A1nchez-8003042b6/" target="_blank" rel="noopener noreferrer" class="mono-link">LinkedIn ↗</a>
@@ -163,7 +164,6 @@
               <div class="card-actions">
                 <a href="https://www.linkedin.com/feed/update/urn:li:activity:7486002300965191680/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
               </div>
-              <!-- TODO: añadir enlace directo al repo de GitHub cuando se publique -->
             </div>
 
             <div class="project-media">
@@ -219,15 +219,15 @@
             <div class="project-cols">
               <div>
                 <h4 class="col-title" data-i18n="p3.c1.t">Procesamiento LiDAR</h4>
-                <p class="col-text" data-i18n-html="p3.c1.d">Suscripción asíncrona a <code>/scan</code> (<code>LaserScan</code>) filtrando únicamente el cono frontal para estimar distancia de impacto sin falsos positivos laterales.</p>
+                <p class="col-text" data-i18n-html="p3.c1.d">Suscripción a <code>/scan</code> (<code>LaserScan</code>, <code>SensorDataQoS</code>) filtrando el cono frontal (<code>±15°</code>) con validación <code>NaN/Inf</code> frente a falsos positivos.</p>
               </div>
               <div>
                 <h4 class="col-title" data-i18n="p3.c2.t">Override sobre /cmd_vel</h4>
-                <p class="col-text" data-i18n-html="p3.c2.d">Intercepción de la teleoperación (<code>/mando_vel</code> → <code>/cmd_vel</code>) frenando de forma autónoma cuando la distancia frontal baja de 0.5 m.</p>
+                <p class="col-text" data-i18n-html="p3.c2.d">Intercepción de <code>/mando_vel</code> → <code>/cmd_vel</code> con frenado autónomo ante obstáculo y <em>watchdog</em> por <em>timeout</em> de escaneo.</p>
               </div>
               <div>
                 <h4 class="col-title" data-i18n="p3.c3.t">Histéresis háptica PS4</h4>
-                <p class="col-text" data-i18n="p3.c3.d">Máquina de estados para gobernar la vibración del mando físico evitando la saturación del bus USB cuando el robot oscila en el umbral.</p>
+                <p class="col-text" data-i18n-html="p3.c3.d">Máquina de estados con histéresis (<code>0.55 m / 0.60 m</code>) para gobernar la vibración USB del mando sin saturar el bus.</p>
               </div>
             </div>
 
@@ -241,43 +241,49 @@
             </div>
           </article>
 
-          <!-- PROYECTO 4: CONTROL PID DISCRETO DE VELOCIDAD — ESP32 -->
+          <!-- PROYECTO 4: ROBOT MÓVIL DIFERENCIAL AUTÓNOMO — ESP32, FREERTOS Y MICRO-ROS -->
           <article class="project-card">
             <div class="card-top">
               <div>
-                <p class="card-kicker" data-i18n="p4.kicker">CONTROL DIGITAL · ESP32 · C++ · UMA</p>
-                <h3 class="card-title" data-i18n="p4.title">Control PID discreto de velocidad — ESP32</h3>
+                <p class="card-kicker" data-i18n="p4.kicker">ROBÓTICA MÓVIL · ESP32 · FREERTOS · MICRO-ROS · UMA</p>
+                <h3 class="card-title" data-i18n="p4.title">Robot móvil diferencial autónomo — ESP32, FreeRTOS y micro-ROS</h3>
                 <p class="card-desc" data-i18n="p4.desc">
-                  Controlador PID discreto diseñado e implementado desde primeros principios en C++ sobre ESP32 para un motor DC con encoder Hall 4×, ejecutado en un lazo determinista por temporizador hardware y validado frente al modelo en MATLAB/Simulink.
+                  Arquitectura modular para robot móvil diferencial sobre ESP32 y FreeRTOS, con telemetría Wi-Fi UDP vía micro-ROS y navegación autónoma en ROS 2 Jazzy. Software T1–T8 validado en banco experimental y simulación (integración final en chasis pendiente).
                 </p>
               </div>
-              <!-- TODO: añadir enlace al repo GitHub cuando se publique (y actualizar al proyecto del robot móvil diferencial) -->
+              <span class="status-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                <span data-i18n="p4.status">En curso</span>
+              </span>
             </div>
 
             <div class="project-media">
-              <img src="assets/img/pid-response.png" alt="Validación experimental del controlador PID discreto en ESP32 a 100 Hz frente al modelo discreto de MATLAB/Simulink y librería externa" loading="lazy" />
+              <img src="assets/img/pid-response.png" alt="Validación experimental del lazo PID discreto a 100 Hz en ESP32 que impulsa el robot móvil diferencial, frente al modelo en MATLAB/Simulink" loading="lazy" />
             </div>
 
             <div class="project-cols">
               <div>
-                <h4 class="col-title" data-i18n="p4.c1.t">Encoder Hall 4× (900 CPR)</h4>
-                <p class="col-text" data-i18n-html="p4.c1.d">Decodificación en cuadratura por interrupciones hardware (<code>ISR</code>) para medir velocidad angular con alta resolución y sin pérdida de flancos.</p>
+                <h4 class="col-title" data-i18n="p4.c1.t">Control PID 100 Hz y FreeRTOS</h4>
+                <p class="col-text" data-i18n-html="p4.c1.d">Doble PID discreto en C++ sobre ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, encoders Hall 4× 900 CPR, derivada filtrada + anti-windup) validado frente a MATLAB/Simulink.</p>
               </div>
               <div>
-                <h4 class="col-title" data-i18n="p4.c2.t">Lazo determinista a 100 Hz</h4>
-                <p class="col-text" data-i18n-html="p4.c2.d">Muestreo rígido gobernado por <code>hw_timer_t</code> a 100 Hz con derivada sobre la medida y filtro paso bajo para evitar picos por cambio de consigna y ruido.</p>
+                <h4 class="col-title" data-i18n="p4.c2.t">micro-ROS, OTA y seguridad</h4>
+                <p class="col-text" data-i18n-html="p4.c2.d">Telemetría Wi-Fi UDP (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), <code>ArduinoOTA</code> con parada segura, 3 sónares no bloqueantes (<code>Core 0</code>) con histéresis y <em>watchdog</em> <code>/cmd_vel</code> (500 ms).</p>
               </div>
               <div>
-                <h4 class="col-title" data-i18n="p4.c3.t">Validación MATLAB / Simulink</h4>
-                <p class="col-text" data-i18n="p4.c3.d">Identificación experimental de la planta, ajuste del controlador discreto en MATLAB/Simulink y contraste directo con la respuesta real en el ESP32.</p>
+                <h4 class="col-title" data-i18n="p4.c3.t">Navegación y estación web</h4>
+                <p class="col-text" data-i18n-html="p4.c3.d">Odometría + <em>Follow the Carrot</em> en ESP32 y ROS 2 Python (7.500+ aserciones C++ con ASan/UBSan) y panel web offline para tablet (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, waypoints y mapa 2D).</p>
               </div>
             </div>
 
             <div class="tag-row">
               <span class="tag">ESP32</span>
+              <span class="tag">FreeRTOS</span>
               <span class="tag">C++</span>
+              <span class="tag">micro-ROS</span>
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">ArduinoOTA</span>
               <span class="tag" data-i18n="p4.t3">Control PID</span>
-              <span class="tag">hw_timer_t</span>
               <span class="tag">MATLAB / Simulink</span>
             </div>
           </article>
@@ -493,6 +499,7 @@
       <div class="footer-actions">
         <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-inverse" data-i18n="cta.email">Escribir correo</a>
         <button type="button" class="btn btn-inverse-ghost copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
+        <a href="assets/cv/JoseMariaLopez_CV_ES.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
         <a href="https://www.linkedin.com/in/jos%C3%A9-mar%C3%ADa-l%C3%B3pez-s%C3%A1nchez-8003042b6/" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">LinkedIn ↗</a>
         <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">GitHub ↗</a>
       </div>
@@ -507,6 +514,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=5"></script>
+  <script src="script.js?v=6"></script>
 </body>
 </html>

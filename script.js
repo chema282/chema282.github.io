@@ -12,6 +12,7 @@
       "hero.summary": "Final-year Electronics, Robotics &amp; Mechatronics Engineering student at the University of Málaga. Focused on designing, integrating, and deploying real-world <strong>robotics software (ROS 2 / C++)</strong>, <strong>embedded systems (ESP32 / FreeRTOS / Linux)</strong>, and <strong>applied perception &amp; AI</strong> from first principles. Open to <strong>Junior Robotics / Embedded Systems Engineer</strong> roles and engineering internships.",
       "cta.email": "Email me",
       "cta.copy": "Copy email",
+      "cta.cv": "Download CV (PDF)",
 
       "strip.degree.label": "Degree",
       "strip.degree.value": "B.Sc. Robotics & Mechatronics",
@@ -54,21 +55,22 @@
       "p3.title": "Haptic Safety Supervisor — TurtleBot3",
       "p3.desc": "C++ supervisor safety node in ROS 2 monitoring a TurtleBot3 teleoperated via a physical PS4 controller in Gazebo, stopping the robot before collision and sending USB haptic feedback.",
       "p3.c1.t": "LiDAR front-cone filtering",
-      "p3.c1.d": "Asynchronous <code>/scan</code> (<code>LaserScan</code>) processing isolating the forward cone to compute obstacle distance without lateral false triggers.",
+      "p3.c1.d": "Subscribes to <code>/scan</code> (<code>LaserScan</code>, <code>SensorDataQoS</code>), isolating the <code>±15°</code> frontal cone with <code>NaN/Inf</code> validation against false triggers.",
       "p3.c2.t": "Autonomous /cmd_vel override",
-      "p3.c2.d": "Intercepts teleoperation commands (<code>/mando_vel</code> → <code>/cmd_vel</code>) and stops the robot autonomously whenever frontal clearance drops below 0.5 m.",
+      "p3.c2.d": "Intercepts teleoperation (<code>/mando_vel</code> → <code>/cmd_vel</code>) for autonomous emergency braking paired with a scan-timeout watchdog.",
       "p3.c3.t": "PS4 haptic hysteresis",
-      "p3.c3.d": "State machine governing Force Feedback rumble on the physical controller to avoid USB bus saturation near the distance threshold.",
+      "p3.c3.d": "Hysteresis state machine (<code>0.55 m / 0.60 m</code>) governing USB PS4 Force Feedback rumble without saturating the bus.",
 
-      "p4.kicker": "DIGITAL CONTROL · ESP32 · C++ · UMA",
-      "p4.title": "Discrete Velocity PID Controller — ESP32",
-      "p4.desc": "Discrete PID controller designed and implemented from first principles in C++ on an ESP32 for a DC motor with a 4× Hall encoder, executed in a deterministic hardware-timer loop and validated against MATLAB/Simulink.",
-      "p4.c1.t": "4× Hall Encoder (900 CPR)",
-      "p4.c1.d": "Quadrature decoding via external hardware interrupts (<code>ISR</code>) to measure angular velocity with high resolution and zero missed edges.",
-      "p4.c2.t": "Deterministic 100 Hz Loop",
-      "p4.c2.d": "Hard-timed 100 Hz sampling via <code>hw_timer_t</code> with derivative-on-measurement and low-pass filtering to suppress setpoint kick and noise.",
-      "p4.c3.t": "MATLAB / Simulink Validation",
-      "p4.c3.d": "Experimental plant identification, discrete controller tuning in MATLAB/Simulink, and direct step-response benchmarking against the real ESP32 loop.",
+      "p4.kicker": "MOBILE ROBOTICS · ESP32 · FREERTOS · MICRO-ROS · UMA",
+      "p4.title": "Autonomous Differential Mobile Robot — ESP32, FreeRTOS & micro-ROS",
+      "p4.desc": "Modular differential-drive mobile robot architecture on ESP32 with FreeRTOS, Wi-Fi UDP micro-ROS telemetry/commands, and autonomous navigation in ROS 2 Jazzy. Tasks T1–T8 validated on test bench and simulation (final chassis integration pending).",
+      "p4.status": "In progress",
+      "p4.c1.t": "100 Hz PID & FreeRTOS",
+      "p4.c1.d": "Dual discrete C++ PID loops on ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, 4× Hall encoders 900 CPR, filtered derivative + anti-windup) validated against MATLAB/Simulink.",
+      "p4.c2.t": "micro-ROS, OTA & Safety",
+      "p4.c2.d": "Wi-Fi UDP telemetry (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), safe-stop <code>ArduinoOTA</code>, non-blocking 3-sonar layer (<code>Core 0</code>) with hysteresis, and 500 ms <code>/cmd_vel</code> watchdog.",
+      "p4.c3.t": "Navigation & Web Station",
+      "p4.c3.d": "Odometry + <em>Follow the Carrot</em> in ESP32 &amp; ROS 2 Python (7,500+ C++ ASan/UBSan assertions) and an offline tablet web panel (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, waypoints, 2D map).",
       "p4.t3": "PID Control",
 
       "sec2.eyebrow": "02 / OTHER PROJECTS",
@@ -140,6 +142,13 @@
     document.querySelectorAll("[data-i18n-html]").forEach((el) => {
       const key = el.dataset.i18nHtml;
       el.innerHTML = lang === "en" && I18N.en[key] ? I18N.en[key] : ES_HTML[key];
+    });
+
+    const cvHref = lang === "en"
+      ? "assets/cv/JoseMariaLopez_CV_EN.pdf"
+      : "assets/cv/JoseMariaLopez_CV_ES.pdf";
+    document.querySelectorAll(".cv-download-link").forEach((link) => {
+      link.setAttribute("href", cvHref);
     });
   }
 
