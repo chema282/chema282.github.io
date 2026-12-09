@@ -3,18 +3,18 @@
 \usepackage[utf8]{inputenc}
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[scaled=0.93]{helvet}
+\usepackage[scaled=0.92]{helvet}
 \renewcommand{\familydefault}{\sfdefault}
 \usepackage[english]{babel}
 \usepackage{microtype}
-\usepackage[a4paper, top=1.05cm, bottom=1.05cm, left=1.25cm, right=1.25cm]{geometry}
+\usepackage[a4paper, top=0.95cm, bottom=0.95cm, left=1.25cm, right=1.25cm]{geometry}
 \usepackage{xcolor}
 \usepackage{titlesec}
 \usepackage{enumitem}
 \usepackage{tabularx}
 \usepackage[hidelinks]{hyperref}
 
-% Palette matching portfolio editorial aesthetic
+% Minimalist editorial palette
 \definecolor{ink}{HTML}{111317}
 \definecolor{accent}{HTML}{1B4D6E}
 \definecolor{body}{HTML}{333942}
@@ -28,119 +28,129 @@
 
 % Section formatting
 \titleformat{\section}
-  {\color{accent}\bfseries\fontsize{9.5}{11}\selectfont}
+  {\color{accent}\bfseries\fontsize{9.2}{10.8}\selectfont}
   {}
   {0pt}
   {\MakeUppercase}
   [\vspace{-0.55em}{\color{rulegray}\rule{\linewidth}{0.6pt}}]
-\titlespacing*{\section}{0pt}{8pt}{4.5pt}
+\titlespacing*{\section}{0pt}{6.5pt}{3.5pt}
 
 % List formatting
 \setlist[itemize]{
   label=\textbullet,
   leftmargin=1.15em,
-  itemsep=1.5pt,
+  itemsep=1.1pt,
   parsep=0pt,
-  topsep=1.5pt,
+  topsep=1.2pt,
   partopsep=0pt
 }
 
 \hypersetup{
   pdftitle={Jose Maria Lopez Sanchez - CV},
   pdfauthor={Jose Maria Lopez Sanchez},
-  pdfsubject={Robotics and Embedded Systems Engineering CV}
+  pdfsubject={Robotics and Embedded Systems Engineering Internship CV}
 }
 
 \newcommand{\projhead}[3]{%
   \noindent\textbf{\color{ink}#1} \hfill {\footnotesize\color{muted}#2}\\[-0.08em]
-  {\footnotesize\color{accent}\textit{#3}}\par\vspace{1.5pt}%
+  {\footnotesize\color{accent}\textit{#3}}\par\vspace{1pt}%
 }
 
 \begin{document}
 
 % ==================== HEADER ====================
 \begin{center}
-  {\fontsize{18}{21}\selectfont\bfseries\color{ink} José María López Sánchez}\\[3pt]
-  {\small\color{body}
+  {\fontsize{17.5}{20.5}\selectfont\bfseries\color{ink} José María López Sánchez}\\[2.5pt]
+  {\footnotesize\color{body}
     Málaga, Spain \;\textbar\;
     \href{mailto:josemarialopezsanchez23@gmail.com}{josemarialopezsanchez23@gmail.com} \;\textbar\;
+    Driving License B\\[1.5pt]
     \href{https://github.com/chema282}{github.com/chema282} \;\textbar\;
     \href{https://chema282.github.io}{chema282.github.io} \;\textbar\;
-    \href{https://www.linkedin.com/in/jos\%C3\%A9-mar\%C3\%ADa-l\%C3\%B3pez-s\%C3\%A1nchez-8003042b6/}{LinkedIn}
+    \href{https://www.linkedin.com/in/jos\%C3\%A9-mar\%C3\%ADa-l\%C3\%B3pez-s\%C3\%A1nchez-8003042b6/}{linkedin.com/in/josé-maría-lópez-sánchez-8003042b6}
   }
 \end{center}
-\vspace{1pt}
+\vspace{0.5pt}
 
 % ==================== PROFILE ====================
 \section{Profile}
 \noindent{\footnotesize
-Final-year Electronics, Robotics \& Mechatronics Engineering student (UMA, Jul 2027) focused on C++/Linux/RTOS embedded systems, ROS 2 robotics software, and applied perception/AI. Seeking an engineering internship (nominative curricular + extracurricular continuity) or Junior Robotics / Embedded Systems role in Málaga.}
+Final-year Electronics, Robotics \& Mechatronics Engineering student (UMA, expected graduation July 2027) focused on C++/Linux/RTOS embedded systems, ROS 2, and applied perception/AI. Available from February 2027 for curricular internships (flexible, part-time or full-time, with potential extracurricular continuity or post-graduation transition) in Mobile Robotics or Embedded Systems in Málaga.}
 
 % ==================== EDUCATION ====================
 \section{Education}
 \noindent\textbf{\color{ink}B.Sc.\ in Electronics, Robotics \& Mechatronics Engineering (GIERM)} \hfill {\footnotesize\color{muted}2023 -- Jul 2027 (Expected)}\\[-0.08em]
-{\footnotesize\color{accent}University of Málaga (UMA) --- School of Industrial Engineering \;\textbar\; Track: Robotics \& Automation}\\[2pt]
-{\footnotesize\textbf{\color{ink}Relevant coursework:} Mobile Robotics \& Control, Industrial Informatics (TwinCAT 3, OPC UA, SCADA), Perception Systems, Digital Electronics (VHDL / AMD Vivado).}
+{\footnotesize\color{accent}University of Málaga (UMA) --- School of Industrial Engineering \;\textbar\; Track: Robotics \& Automation \;\textbar\; GPA: 7.48/10}\\[1.5pt]
+{\footnotesize\textbf{\color{ink}Relevant coursework:} Mobile Robotics \& Control, Industrial Informatics, Perception Systems, and Digital Electronics.}
 
 % ==================== PROJECTS ====================
 \section{Featured Engineering Projects}
 
-\projhead{Bachelor's Thesis --- Contextual Robot Navigation with Behavior Trees \& AI}
-  {MAPIR, UMA \textbar\ 2026--2027 (In progress)}
+\projhead{Bachelor's Thesis --- Contextual Robot Navigation with BehaviorTree.CPP \& AI}
+  {MAPIR Group, UMA \textbar\ 2026--2027 (In progress)}
   {ROS 2 Jazzy $\cdot$ C++ $\cdot$ Nav2 $\cdot$ BehaviorTree.CPP v4 $\cdot$ Groot2 $\cdot$ Gazebo Harmonic $\cdot$ YOLO $\cdot$ LVLMs}
-\begin{itemize}\small
-  \item Designing and integrating a contextual navigation architecture on the real \textbf{Sancho} mobile robot at MAPIR (UMA), validated in \texttt{Gazebo Harmonic} simulation with live task inspection in \texttt{Groot2}.
-  \item Combining classical \texttt{ROS 2 Jazzy} / \texttt{Nav2} planning with computer vision models (\texttt{YOLO}, \texttt{LVLMs}) inside deterministic \texttt{BehaviorTree.CPP v4} trees for semantic decision-making and fault recovery.
+\begin{itemize}\footnotesize
+  \item Design and integrate a contextual navigation architecture for the real \textbf{Sancho} mobile robot within the MAPIR research group (UMA), validated in Gazebo Harmonic simulation and monitored in real time with Groot2.
+  \item Combine classical planning (ROS 2 Jazzy / Nav2) with computer vision models (YOLO and LVLMs) using BehaviorTree.CPP v4 to enable semantic decision-making and autonomous fault recovery.
 \end{itemize}
-\vspace{4pt}
+\vspace{3pt}
 
 \projhead{Autonomous Differential Mobile Robot --- ESP32, FreeRTOS \& micro-ROS}
   {UMA \textbar\ 2026 (Bench \& simulation validated)}
-  {ESP32 $\cdot$ FreeRTOS $\cdot$ C++ $\cdot$ micro-ROS $\cdot$ ROS 2 Jazzy $\cdot$ ArduinoOTA $\cdot$ MATLAB / Simulink}
-\begin{itemize}\small
-  \item Implemented dual discrete 100\,Hz PID velocity loops in C++ on ESP32 (FreeRTOS Core 1 \texttt{vTaskDelayUntil}, 4$\times$ Hall encoders 900\,CPR, derivative-on-measurement + anti-windup clamping), validated against MATLAB/Simulink.
-  \item Built a non-blocking 3-sonar safety layer (Core 0 sequential firing, hysteresis), \texttt{micro-ROS} Wi-Fi UDP telemetry (\texttt{/robot/pose}, \texttt{/robot/vel\_*}, \texttt{/robot/sonares}), and \texttt{ArduinoOTA} with safe PWM shutdown.
-  \item Developed Follow-the-Carrot navigation (ESP32 C++ \& ROS 2 Python with 500\,ms \texttt{/cmd\_vel} watchdog, verified via 7,500+ C++ ASan/UBSan assertions) and an offline tablet web control station (HTTP/SSE: joystick, Teach \& Repeat, waypoints, 2D sonar map).
+  {ESP32 $\cdot$ FreeRTOS $\cdot$ C++ $\cdot$ micro-ROS $\cdot$ ROS 2 Jazzy $\cdot$ ArduinoOTA $\cdot$ MATLAB/Simulink}
+\begin{itemize}\footnotesize
+  \item Implemented a real-time velocity control system (dual discrete 100\,Hz PID loops with anti-windup) in C++ on ESP32 and FreeRTOS, validating experimental step response against MATLAB/Simulink models.
+  \item Developed a decoupled multitasking architecture featuring a non-blocking ultrasonic safety layer, Wi-Fi UDP telemetry via micro-ROS, and wireless OTA updates with safe motor shutdown.
+  \item Programmed Follow-the-Carrot navigation (ESP32 and ROS 2) with a safety watchdog, an automated C++ test suite exceeding 7500 assertions, and an offline web station for teleoperation and 2D mapping.
 \end{itemize}
-\vspace{4pt}
+\vspace{3pt}
 
-\projhead{Haptic Safety Supervisor --- TurtleBot3 \textnormal{\footnotesize(\href{https://github.com/chema282/freno-emergencia-feedback-ros2}{GitHub})}}
-  {ROS 2 Jazzy / C++ \textbar\ 2026}
-  {ROS 2 Jazzy $\cdot$ C++ $\cdot$ Gazebo $\cdot$ LaserScan $\cdot$ Force Feedback}
-\begin{itemize}\small
-  \item Hardened real-time C++ node filtering the frontal LiDAR cone (\textpm 15\textdegree, \texttt{SensorDataQoS}, \texttt{NaN/Inf} validation, scan-timeout watchdog) to override \texttt{/cmd\_vel} before impact and drive USB PS4 controller rumble via a hysteresis state machine (0.55\,m / 0.60\,m).
+\projhead{Haptic Safety Supervisor --- TurtleBot3}
+  {Personal \textbar\ 2026}
+  {ROS 2 Jazzy $\cdot$ C++ $\cdot$ Gazebo $\cdot$ LaserScan $\cdot$ Force Feedback \;\textbar\; \href{https://github.com/chema282/freno-emergencia-feedback-ros2}{github.com/chema282/freno-emergencia-feedback-ros2}}
+\begin{itemize}\footnotesize
+  \item Built a C++ supervisor node (ROS 2 Jazzy / Gazebo) that filters LiDAR scans in real time to prevent collisions, overriding velocity commands and driving USB controller haptic rumble via a hysteresis state machine.
 \end{itemize}
-\vspace{4pt}
+\vspace{3pt}
 
 \projhead{Low-Cost 3D LiDAR Scanner with micro-ROS}
-  {ESP32 / ROS 2 Jazzy \textbar\ 2026}
-  {micro-ROS $\cdot$ ROS 2 Jazzy $\cdot$ ESP32 $\cdot$ VL53L0X ToF $\cdot$ Python $\cdot$ RViz2 $\cdot$ Ubuntu 24.04}
-\begin{itemize}\small
-  \item Battery-powered ESP32 driving a \texttt{VL53L0X} Time-of-Flight sensor on dual Pan/Tilt \texttt{SG90} servos, streaming spherical telemetry over UDP via \texttt{micro-ROS} to a ROS 2 Python node generating \texttt{PointCloud2} in \texttt{RViz2}.
+  {Personal \textbar\ 2026}
+  {micro-ROS $\cdot$ ROS 2 Jazzy $\cdot$ ESP32 $\cdot$ VL53L0X ToF $\cdot$ Python $\cdot$ RViz2}
+\begin{itemize}\footnotesize
+  \item Built a portable 3D scanner using a battery-powered ESP32 and VL53L0X ToF sensor on a pan/tilt mechanism, streaming spherical telemetry over UDP via micro-ROS to a ROS 2 Python node to generate and visualize \texttt{PointCloud2} clouds in RViz2.
 \end{itemize}
-\vspace{4pt}
+\vspace{3pt}
 
-\projhead{Industrial Automation (SCADA / Robotics) \& Custom Hardware}
-  {UMA / Personal \textbar\ 2025--2026}
-  {TwinCAT 3 $\cdot$ Ignition Perspective $\cdot$ OPC UA $\cdot$ ABB RAPID $\cdot$ KiCad $\cdot$ JLCPCB}
-\begin{itemize}\small
-  \item \textbf{Industrial SCADA \& Palletizing:} Connected a Beckhoff \texttt{TwinCAT 3} controller to an \texttt{Ignition Perspective} SCADA UI over \texttt{OPC UA} for plant monitoring/alarms; programmed parametric palletizing in \texttt{RAPID} (\texttt{ABB IRB 1090}).
-  \item \textbf{Custom SMD PCB (\href{https://github.com/chema282/Llavero-PCB}{Llavero-PCB}):} End-to-end schematic, compact SMD layout, silkscreen, and Gerber generation in \texttt{KiCad}, fabricated at JLCPCB. Also author of open-source \texttt{SKILL.md} AI agent workflows (\href{https://github.com/chema282/study-skills}{study-skills}).
+\projhead{Industrial Automation: SCADA \& Robotics}
+  {UMA \textbar\ 2025--2026}
+  {Beckhoff TwinCAT 3 $\cdot$ Ignition Perspective $\cdot$ OPC UA $\cdot$ ABB RobotStudio $\cdot$ RAPID $\cdot$ IRB 1090}
+\begin{itemize}\footnotesize
+  \item Integrated in a team a Beckhoff TwinCAT 3 controller with an Ignition Perspective SCADA interface over OPC UA for process monitoring, alarm handling, and plant control.
+  \item Programmed a parametric palletizing cell in RAPID (ABB RobotStudio, IRB 1090) with dynamic trajectory calculation and FlexPendant operator interface.
+\end{itemize}
+\vspace{3pt}
+
+\projhead{Custom Hardware Design: SMD PCB}
+  {Personal \textbar\ 2026}
+  {KiCad $\cdot$ SMD Layout $\cdot$ Gerber Files $\cdot$ JLCPCB \;\textbar\; \href{https://github.com/chema282/Llavero-PCB}{github.com/chema282/Llavero-PCB}}
+\begin{itemize}\footnotesize
+  \item Designed an end-to-end custom SMD PCB in KiCad (schematic capture, compact layout, custom silkscreen, and Gerber generation), validating external manufacturing at JLCPCB.
 \end{itemize}
 
 % ==================== TECHNICAL STACK ====================
 \section{Technical Stack}
 \begin{tabularx}{\linewidth}{@{}l X@{}}
-  \footnotesize\textbf{\color{ink}Robotics \& Perception:} & \footnotesize ROS 2 (Jazzy), Nav2, BehaviorTree.CPP, Groot2, Gazebo Harmonic, micro-ROS, OpenCV, YOLO, MediaPipe, RViz2 \\
-  \footnotesize\textbf{\color{ink}Languages \& Embedded:} & \footnotesize C++, Python, C, ESP32, FreeRTOS, Linux (Ubuntu 24.04), VHDL (AMD Vivado), KiCad, Git, CMake, MATLAB / Simulink \\
-  \footnotesize\textbf{\color{ink}Industrial OT / IIoT:} & \footnotesize Beckhoff TwinCAT 3, Ignition Perspective (SCADA), OPC UA, MQTT, Siemens S7-1200, ABB RAPID (RobotStudio), Node-RED
+  \footnotesize\textbf{\color{ink}Robotics \& Perception:} & \footnotesize ROS 2 (Jazzy), Nav2, BehaviorTree.CPP, Groot2, Gazebo Harmonic, micro-ROS, OpenCV, YOLO, MediaPipe, RViz2. \\
+  \footnotesize\textbf{\color{ink}Languages \& Development:} & \footnotesize C++, Python, C, Linux (Ubuntu 24.04), Git, CMake, MATLAB/Simulink. \\
+  \footnotesize\textbf{\color{ink}Embedded Systems \& Hardware:} & \footnotesize ESP32, FreeRTOS, VHDL (AMD Vivado), KiCad. \\
+  \footnotesize\textbf{\color{ink}Industrial OT/IIoT:} & \footnotesize Beckhoff TwinCAT 3, Ignition Perspective (SCADA), OPC UA, MQTT, Siemens S7-1200, ABB RAPID (RobotStudio), Node-RED.
 \end{tabularx}
 
 % ==================== LANGUAGES & CERTIFICATIONS ====================
 \section{Languages \& Certifications}
-\begin{itemize}\small
-  \item \textbf{\color{ink}Languages:} Spanish (Native) \;\textbar\; English C1 Advanced (Cambridge English CAE, Jun 2022 --- ID \texttt{B8545936}).
-  \item \textbf{\color{ink}Certifications:} Altium Education Course --- PCB Design (Jul 2026, ID \texttt{cert\_960t48ds}) \;\textbar\; Build Agent Skills with Google (Nov 2026, ID \texttt{29930974}).
+\begin{itemize}\footnotesize
+  \item \textbf{\color{ink}Languages:} Spanish (Native) \;\textbar\; English C1 Advanced (Cambridge English CAE, Jun 2022).
+  \item \textbf{\color{ink}Certifications:} Altium Education Course --- PCB Design (Jul 2026) \;\textbar\; Build Agent Skills with Google (Nov 2026).
 \end{itemize}
 
 \end{document}
