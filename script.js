@@ -88,8 +88,8 @@
       "g3.desc": "End-to-end custom PCB designed from scratch in KiCad and fabricated at JLCPCB: full workflow from schematic capture and compact SMD layout (1206 LEDs, KMR2 switch, CR2032 holder) to custom silkscreen and Gerber output.",
 
       "g4.kicker": "CONTEXT ENGINEERING · OPEN SOURCE",
-      "g4.title": "Study Skills — AI Agent Study Workflows",
-      "g4.desc": "Open-source suite of <code>SKILL.md</code> agent workflows focused on context engineering and quality control against blind \"vibe coding\": trade-off-driven design, <code>TODO(human)</code> blocks, <code>git diff</code> audits, and technical defense drills.",
+      "g4.title": "Study Skills — AI Study & Co-Coding Workflows",
+      "g4.desc": "Open-source suite of <strong>7 skills</strong> in <code>SKILL.md</code>: adaptive exam planning (<code>study-plan</code> with a low-token Python scanner), closed-loop active study, and anti-\"vibe coding\" guardrails (<code>TODO(human)</code> blocks and <code>git diff</code> audits).",
 
       "sec3.eyebrow": "03 / TECHNICAL STACK",
       "sec3.title": "Tools and technologies",
