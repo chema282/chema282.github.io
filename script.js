@@ -28,7 +28,7 @@
 
       "sec1.eyebrow": "01 / FEATURED PROJECTS",
       "sec1.title": "Robotics, embedded systems, and control",
-      "sec1.lead": "ROS 2 navigation architectures, 3D perception with micro-ROS, C++ safety supervision, and deterministic microcontroller PID control.",
+      "sec1.lead": "ROS 2 navigation architectures, FreeRTOS/ESP32 embedded control, 3D perception with micro-ROS, LVGL/IoT touch interfaces, and C++ safety supervision.",
 
       "tfg.kicker": "BACHELOR'S THESIS (TFG) · UNIVERSITY OF MÁLAGA · 2026–2027",
       "tfg.title": "Bachelor's Thesis — Contextual Robot Navigation with Behavior Trees & AI",
@@ -99,6 +99,16 @@
       "p4.sp2.v": "ESP32 DevKitC · 2× JGA25-370 (12 V) geared motors w/ Hall encoders · L298N H-bridge driver · 3× US-016 ultrasonic sonars · differential chassis w/ caster wheel · 12 V battery pack + 5 V USB powerbank",
       "p4.t2": "Wi-Fi OTA",
       "p4.t3": "PID Control",
+
+      "p5.kicker": "EMBEDDED SYSTEMS · IOT · ESP32 · LVGL · 2026",
+      "p5.title": "ESP32 IoT Pomodoro Timer",
+      "p5.desc": "Physical productivity device designed and programmed from scratch on an ESP32-2432S028R (Cheap Yellow Display) featuring a 2.8\" touch TFT display, passive buzzer, C++ GUI built with LVGL, and automatic cloud session logging.",
+      "p5.c1.t": "Hardware & SPI bus",
+      "p5.c1.d": "<code>ESP32-2432S028R</code> board (2.8\" 320×240 TFT via <code>TFT_eSPI</code>), resistive <code>XPT2046</code> touch over <code>VSPI</code> with manual coordinate calibration, and a passive buzzer alarm (GPIO 22).",
+      "p5.c2.t": "C++ touch GUI (LVGL)",
+      "p5.c2.d": "Screens designed in SquareLine Studio and exported to C/C++ on <code>LVGL</code>: subject selector, interactive <code>lv_arc</code> timer dial, event callbacks, and <em>Start / Pause / Stop</em> state logic.",
+      "p5.c3.t": "IoT data logging (HTTPS)",
+      "p5.c3.d": "Upon finishing each session, the ESP32 sends date, subject, and duration over Wi-Fi (<code>WiFiClientSecure</code> + <code>HTTPClient</code>) to Google Sheets via the Google Apps Script API.",
 
       "sec2.eyebrow": "02 / OTHER PROJECTS",
       "sec2.title": "Industrial automation, hardware, and engineering tooling",
@@ -270,8 +280,8 @@
     updateRobotCaption();
 
     const cvHref = lang === "en"
-      ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=9"
-      : "assets/cv/JoseMariaLopez_CV_ES.pdf?v=9";
+      ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=10"
+      : "assets/cv/JoseMariaLopez_CV_ES.pdf?v=10";
     document.querySelectorAll(".cv-download-link").forEach((link) => {
       link.setAttribute("href", cvHref);
     });

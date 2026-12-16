@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=10" />
+  <link rel="stylesheet" href="styles.css?v=11" />
 </head>
 <body>
   <header class="site-header">
@@ -56,7 +56,7 @@
         <div class="hero-actions">
           <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-primary" data-i18n="cta.email">Escribir correo</a>
           <button type="button" class="btn btn-secondary copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
-          <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
+          <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=10" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
           <div class="hero-links">
             <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/josemarialopezsanchez/" target="_blank" rel="noopener noreferrer" class="mono-link">LinkedIn ↗</a>
@@ -96,7 +96,7 @@
             <p class="eyebrow" data-i18n="sec1.eyebrow">01 / PROYECTOS DESTACADOS</p>
             <h2 class="section-title" data-i18n="sec1.title">Robótica, sistemas embebidos y control</h2>
             <p class="section-lead" data-i18n="sec1.lead">
-              Arquitecturas de navegación en ROS 2, percepción 3D con micro-ROS, supervisión de seguridad en C++ y control PID determinista sobre microcontrolador.
+              Arquitecturas de navegación en ROS 2, control embebido en FreeRTOS/ESP32, percepción 3D con micro-ROS, interfaces táctiles LVGL/IoT y supervisión de seguridad en C++.
             </p>
           </div>
         </div>
@@ -328,7 +328,63 @@
             </div>
           </article>
 
-          <!-- PROYECTO 4: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
+          <!-- PROYECTO 4: TEMPORIZADOR POMODORO IOT EN ESP32 -->
+          <article class="project-card" id="pomodoro-iot">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p5.kicker">SISTEMAS EMBEBIDOS · IOT · ESP32 · LVGL · 2026</p>
+                <h3 class="card-title" data-i18n="p5.title">Temporizador Pomodoro IoT en ESP32</h3>
+                <p class="card-desc" data-i18n="p5.desc">
+                  Dispositivo físico de productividad diseñado y programado desde cero sobre placa ESP32-2432S028R (Cheap Yellow Display) con pantalla TFT táctil de 2.8", buzzer pasivo, interfaz gráfica en C++ con LVGL y registro automático de sesiones en la nube.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/Pomodoro-IoT-ESP32" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+                <a href="https://www.linkedin.com/posts/josemarialopezsanchez_iot-hardware-lvgl-ugcPost-7436526427887263744-eLHl/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
+              </div>
+            </div>
+
+            <div class="project-media project-media--stage">
+              <video
+                class="stage-video"
+                controls
+                playsinline
+                webkit-playsinline
+                preload="none"
+                poster="assets/img/pomodoro-iot.jpg"
+                aria-label="Demostración del temporizador Pomodoro IoT en placa ESP32-2432S028R con pantalla táctil LVGL y buzzer pasivo"
+              >
+                <source src="assets/video/pomodoro-iot.mp4" type="video/mp4" />
+              </video>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p5.c1.t">Hardware y bus SPI</h4>
+                <p class="col-text" data-i18n-html="p5.c1.d">Placa <code>ESP32-2432S028R</code> (TFT 2.8" 320×240 con <code>TFT_eSPI</code>), táctil resistivo <code>XPT2046</code> por <code>VSPI</code> con calibración manual de coordenadas y alarma sonora en buzzer pasivo (GPIO 22).</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p5.c2.t">GUI táctil en C++ (LVGL)</h4>
+                <p class="col-text" data-i18n-html="p5.c2.d">Pantallas diseñadas en SquareLine Studio y exportadas a C/C++ sobre <code>LVGL</code>: selector de asignaturas, arco de tiempo <code>lv_arc</code>, callbacks de eventos y lógica <em>Start / Pause / Stop</em>.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p5.c3.t">Data logging IoT (HTTPS)</h4>
+                <p class="col-text" data-i18n-html="p5.c3.d">Al completar cada sesión, el ESP32 envía por Wi-Fi (<code>WiFiClientSecure</code> + <code>HTTPClient</code>) fecha, asignatura y duración a Google Sheets mediante la API de Google Apps Script.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">ESP32</span>
+              <span class="tag">C++</span>
+              <span class="tag">LVGL</span>
+              <span class="tag">SquareLine Studio</span>
+              <span class="tag">TFT / SPI</span>
+              <span class="tag">Wi-Fi HTTPS</span>
+              <span class="tag">Apps Script</span>
+            </div>
+          </article>
+
+          <!-- PROYECTO 5: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
           <article class="project-card">
             <div class="card-top">
               <div>
@@ -409,22 +465,6 @@
         </article>
 
         <div class="compact-grid-3">
-          <!-- 2. PALETIZADO INDUSTRIAL — ABB ROBOTSTUDIO -->
-          <article class="compact-card">
-            <div>
-              <p class="card-kicker" data-i18n="g2.kicker">ROBÓTICA INDUSTRIAL · UMA</p>
-              <h3 class="compact-title" data-i18n="g2.title">Paletizado industrial — ABB RobotStudio</h3>
-              <p class="compact-text" data-i18n-html="g2.desc">
-                Programación en <code>RAPID</code> sobre <code>ABB IRB 1090</code> con cálculo paramétrico de <code>robtarget</code> (<code>OrientZYX</code>, <code>RelTool</code>), consigna desde FlexPendant y lógica de estación para construir o desmontar niveles.
-              </p>
-            </div>
-            <div class="tag-row">
-              <span class="tag">ABB RobotStudio</span>
-              <span class="tag">RAPID</span>
-              <span class="tag">IRB 1090</span>
-            </div>
-          </article>
-
           <!-- 3. DISEÑO Y FABRICACIÓN DE PCB SMD — KICAD -->
           <article class="compact-card">
             <div>
@@ -448,7 +488,23 @@
             </div>
           </article>
 
-          <!-- 4. STUDY SKILLS -->
+          <!-- 4. PALETIZADO INDUSTRIAL — ABB ROBOTSTUDIO -->
+          <article class="compact-card">
+            <div>
+              <p class="card-kicker" data-i18n="g2.kicker">ROBÓTICA INDUSTRIAL · UMA</p>
+              <h3 class="compact-title" data-i18n="g2.title">Paletizado industrial — ABB RobotStudio</h3>
+              <p class="compact-text" data-i18n-html="g2.desc">
+                Programación en <code>RAPID</code> sobre <code>ABB IRB 1090</code> con cálculo paramétrico de <code>robtarget</code> (<code>OrientZYX</code>, <code>RelTool</code>), consigna desde FlexPendant y lógica de estación para construir o desmontar niveles.
+              </p>
+            </div>
+            <div class="tag-row">
+              <span class="tag">ABB RobotStudio</span>
+              <span class="tag">RAPID</span>
+              <span class="tag">IRB 1090</span>
+            </div>
+          </article>
+
+          <!-- 5. STUDY SKILLS -->
           <article class="compact-card">
             <div>
               <div class="compact-head">
@@ -491,7 +547,7 @@
           <div class="stack-row">
             <p class="stack-cat" data-i18n="st.c2">Lenguajes y sistemas embebidos</p>
             <p class="stack-items">
-              C++ <span class="stack-sep">/</span> Python <span class="stack-sep">/</span> C <span class="stack-sep">/</span> ESP32 <span class="stack-sep">/</span> FreeRTOS <span class="stack-sep">/</span> Linux (Ubuntu 24.04) <span class="stack-sep">/</span> VHDL (AMD Vivado) <span class="stack-sep">/</span> KiCad <span class="stack-sep">/</span> Git <span class="stack-sep">/</span> CMake
+              C++ <span class="stack-sep">/</span> Python <span class="stack-sep">/</span> C <span class="stack-sep">/</span> ESP32 <span class="stack-sep">/</span> FreeRTOS <span class="stack-sep">/</span> LVGL <span class="stack-sep">/</span> Linux (Ubuntu 24.04) <span class="stack-sep">/</span> VHDL (AMD Vivado) <span class="stack-sep">/</span> KiCad <span class="stack-sep">/</span> Git <span class="stack-sep">/</span> CMake
             </p>
           </div>
           <div class="stack-row">
@@ -584,7 +640,7 @@
       <div class="footer-actions">
         <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-inverse" data-i18n="cta.email">Escribir correo</a>
         <button type="button" class="btn btn-inverse-ghost copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
-        <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=9" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
+        <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=10" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
         <a href="https://www.linkedin.com/in/josemarialopezsanchez/" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">LinkedIn ↗</a>
         <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">GitHub ↗</a>
       </div>
@@ -599,6 +655,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=9"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>
