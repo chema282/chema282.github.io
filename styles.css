@@ -478,6 +478,210 @@ code {
   background: var(--surface-tint);
 }
 
+.project-media--stage {
+  background: #14191f;
+}
+
+.stage-video,
+.stage-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.stage-image {
+  background: #ffffff;
+}
+
+.stage-video[hidden],
+.stage-image[hidden] {
+  display: none;
+}
+
+.media-bar {
+  margin-top: 10px;
+  padding: 10px 12px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.media-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.media-tab {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: var(--body);
+  background: var(--surface-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  padding: 5px 11px;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.media-tab:hover {
+  color: var(--ink);
+  border-color: var(--border-strong);
+  background: var(--surface-tint);
+}
+
+.media-tab.is-active {
+  background: var(--ink);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+.media-caption {
+  margin: 10px 0 0;
+  padding-top: 9px;
+  border-top: 1px solid var(--border);
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--body);
+}
+
+.media-caption strong {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.project-metrics {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-top: 16px;
+  padding: 15px 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.project-metrics .strip-value {
+  font-family: var(--font-mono);
+  font-size: 13.5px;
+  font-weight: 500;
+}
+
+.project-metrics .strip-sub {
+  font-size: 12.5px;
+}
+
+.tech-details {
+  margin: 0 0 16px;
+  background: var(--bg);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+}
+
+.tech-summary {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 11px 14px;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  letter-spacing: 0.03em;
+  color: var(--ink);
+  user-select: none;
+  transition: background-color 0.15s ease;
+}
+
+.tech-summary::-webkit-details-marker {
+  display: none;
+}
+
+.tech-summary:hover {
+  background: var(--surface-tint);
+}
+
+.tech-summary-icon {
+  position: relative;
+  width: 12px;
+  height: 12px;
+  flex-shrink: 0;
+}
+
+.tech-summary-icon::before,
+.tech-summary-icon::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  background: var(--accent);
+  transform: translate(-50%, -50%);
+  transition: transform 0.18s ease, opacity 0.18s ease;
+}
+
+.tech-summary-icon::before {
+  width: 11px;
+  height: 1.5px;
+}
+
+.tech-summary-icon::after {
+  width: 1.5px;
+  height: 11px;
+}
+
+.tech-details[open] .tech-summary {
+  border-bottom: 1px solid var(--border);
+}
+
+.tech-details[open] .tech-summary-icon::after {
+  opacity: 0;
+  transform: translate(-50%, -50%) rotate(90deg);
+}
+
+.tech-details-body {
+  padding: 16px 14px 14px;
+}
+
+.deepdive-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  padding-bottom: 14px;
+}
+
+.mini-spec-table {
+  border-top: 1px solid var(--border);
+}
+
+.mini-spec-row {
+  display: grid;
+  grid-template-columns: 175px 1fr;
+  gap: 16px;
+  padding: 10px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: baseline;
+}
+
+.mini-spec-row:last-child {
+  border-bottom: none;
+  padding-bottom: 2px;
+}
+
+.mini-spec-key {
+  font-family: var(--font-mono);
+  font-size: 10.5px;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.mini-spec-val {
+  font-size: 13.5px;
+  line-height: 1.5;
+  color: var(--body);
+}
+
 .tfg-card .project-media {
   background: var(--surface-card);
 }
@@ -858,19 +1062,22 @@ code {
 
 /* Responsive */
 @media (max-width: 920px) {
-  .profile-strip {
+  .profile-strip,
+  .project-metrics {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .bg-grid,
   .project-cols,
+  .deepdive-grid,
   .compact-grid,
   .compact-grid-3,
   .compact-card--wide {
     grid-template-columns: 1fr;
   }
 
-  .stack-row {
+  .stack-row,
+  .mini-spec-row {
     grid-template-columns: 1fr;
     gap: 6px;
   }
@@ -911,7 +1118,8 @@ code {
     align-items: flex-start;
   }
 
-  .profile-strip {
+  .profile-strip,
+  .project-metrics {
     grid-template-columns: 1fr;
     gap: 14px;
   }

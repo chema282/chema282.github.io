@@ -21,7 +21,7 @@
       "strip.focus.value": "Robotics, Embedded & Control",
       "strip.focus.sub": "ROS 2 · C++ · Linux · RTOS · OT",
       "strip.tfg.label": "Current thesis",
-      "strip.tfg.value": "Contextual Navigation (MAPIR)",
+      "strip.tfg.value": "Contextual Navigation",
       "strip.tfg.sub": "Sancho Robot · Nav2 · BT.CPP · AI",
       "strip.lang.label": "Languages",
       "strip.lang.value": "Spanish · English C1",
@@ -30,12 +30,12 @@
       "sec1.title": "Robotics, embedded systems, and control",
       "sec1.lead": "ROS 2 navigation architectures, 3D perception with micro-ROS, C++ safety supervision, and deterministic microcontroller PID control.",
 
-      "tfg.kicker": "BACHELOR'S THESIS (TFG) · MAPIR LAB (UMA) · 2026–2027",
+      "tfg.kicker": "BACHELOR'S THESIS (TFG) · UNIVERSITY OF MÁLAGA · 2026–2027",
       "tfg.title": "Bachelor's Thesis — Contextual Robot Navigation with Behavior Trees & AI",
-      "tfg.desc": "Contextual navigation architecture developed on the real Sancho mobile robot at the MAPIR research group (UMA), combining classical ROS 2 Jazzy planning with semantic perception and AI for real-world environments.",
+      "tfg.desc": "Contextual navigation architecture in ROS 2 Jazzy combining classical planning (Nav2) with semantic perception and AI for real-world environments, developed in simulation and targeted for validation on the Sancho mobile robot.",
       "tfg.status": "In progress",
-      "tfg.c1.t": "Real Sancho Platform (MAPIR)",
-      "tfg.c1.d": "Development and integration on the real <strong>Sancho</strong> mobile robot at the <strong>MAPIR lab (UMA)</strong>, validated in simulation using <code>Gazebo Harmonic</code>.",
+      "tfg.c1.t": "Simulation & Sancho Robot",
+      "tfg.c1.d": "Development and testing in simulation using <code>Gazebo Harmonic</code>, with a decoupled architecture designed for experimental validation on the <strong>Sancho</strong> mobile robot (UMA).",
       "tfg.c2.t": "Planning & Behavior Trees",
       "tfg.c2.d": "Deterministic task orchestration and fault recovery integrating <code>ROS 2 Jazzy</code>, <code>Nav2</code>, <code>BehaviorTree.CPP v4</code>, and live inspection in <code>Groot2</code>.",
       "tfg.c3.t": "Semantic Perception & AI",
@@ -61,16 +61,43 @@
       "p3.c3.t": "PS4 haptic hysteresis",
       "p3.c3.d": "Hysteresis state machine (<code>0.55 m / 0.60 m</code>) governing USB PS4 Force Feedback rumble without saturating the bus.",
 
-      "p4.kicker": "MOBILE ROBOTICS · ESP32 · FREERTOS · MICRO-ROS · UMA",
+      "p4.kicker": "MOBILE ROBOTICS · ESP32 · FREERTOS · MICRO-ROS · UMA · 2026",
       "p4.title": "Autonomous Differential Mobile Robot — ESP32, FreeRTOS & micro-ROS",
-      "p4.desc": "Modular differential-drive mobile robot architecture on ESP32 with FreeRTOS, Wi-Fi UDP micro-ROS telemetry/commands, and autonomous navigation in ROS 2 Jazzy. Tasks T1–T8 validated on test bench and simulation (final chassis integration pending).",
-      "p4.status": "In progress",
+      "p4.desc": "Real differential-drive mobile robot designed, calibrated, and tested end-to-end on ESP32, FreeRTOS, and micro-ROS over Wi-Fi UDP. Features dual 100 Hz discrete PID control, a 3× US-016 sonar safety layer, onboard and distributed ROS 2 Jazzy Follow the Carrot navigation, wireless OTA updates, and an offline tablet web station.",
+      "p4.tab.t8": "T8 · Web Station",
+      "p4.tab.t7": "T7 · ROS 2 /cmd_vel",
+      "p4.tab.t5": "T5 · ESP32 Square",
+      "p4.tab.t3": "T3 · Circle",
+      "p4.tab.t4": "T4 · Heading 2 m",
+      "p4.tab.pid": "100 Hz PID",
+      "p4.cap.t8": "<strong>T8 · Offline web control station (HTTP/SSE):</strong> joystick teleoperation, <em>Teach &amp; Repeat</em>, return-to-home, live 2D sonar mapping, and T6 obstacle safety braking (3× US-016) on the real robot.",
+      "p4.m1.l": "Floor accuracy",
+      "p4.m1.s": "2 m straight (T1/T2) · R = 0.4 m closure (T3)",
+      "p4.m2.l": "Real-time loop",
+      "p4.m2.s": "Dual PID Core 1 · micro-ROS UDP telemetry",
+      "p4.m3.l": "Safety & OTA",
+      "p4.m3.s": "30/35 cm hysteresis · /cmd_vel watchdog",
+      "p4.m4.l": "Web station (T8)",
+      "p4.m4.v": "Teach & Repeat · RTH",
+      "p4.m4.s": "Joystick, return-to-home & live 2D map",
       "p4.c1.t": "100 Hz PID & FreeRTOS",
-      "p4.c1.d": "Dual discrete C++ PID loops on ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, 4× Hall encoders 900 CPR, filtered derivative + anti-windup) validated against MATLAB/Simulink.",
+      "p4.c1.d": "Dual discrete C++ PID loops on ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, 2× JGA25-370 with 4× Hall encoders 900 CPR, filtered derivative + anti-windup) calibrated on the floor and validated against MATLAB/Simulink.",
       "p4.c2.t": "micro-ROS, OTA & Safety",
-      "p4.c2.d": "Wi-Fi UDP telemetry (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), safe-stop <code>ArduinoOTA</code>, non-blocking 3-sonar layer (<code>Core 0</code>) with hysteresis, and 500 ms <code>/cmd_vel</code> watchdog.",
-      "p4.c3.t": "Navigation & Web Station",
-      "p4.c3.d": "Odometry + <em>Follow the Carrot</em> in ESP32 &amp; ROS 2 Python (7,500+ C++ ASan/UBSan assertions) and an offline tablet web panel (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, waypoints, 2D map).",
+      "p4.c2.d": "20 Hz Wi-Fi UDP telemetry (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), safe-stop wireless OTA firmware updates, 3× US-016 sonars on <code>Core 0</code>, and a 500 ms <code>/cmd_vel</code> watchdog.",
+      "p4.c3.t": "T1–T8 Navigation & Web Station",
+      "p4.c3.d": "Odometry and polyline-projected <em>Follow the Carrot</em> (<code>Ld = 0.20 m</code>) on both ESP32 and ROS 2 Python, plus an offline tablet web station (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, return-to-home, and 2D obstacle map).",
+      "p4.det.summary": "Technical details, ROS 2 architecture & hardware",
+      "p4.dd1.t": "Polyline Follow the Carrot",
+      "p4.dd1.d": "Instead of aiming directly at the next vertex, the robot's pose is projected onto the active segment and the carrot target slides <code>Ld = 0.20 m</code> along the path, preventing abrupt turns and corner cutting.",
+      "p4.dd2.t": "Non-blocking sonar safety",
+      "p4.dd2.d": "The 3 front US-016 sonars run in an independent task (<code>Core 0</code>) with median filtering and hysteresis (<code>30/35 cm</code>). Obstacles pause motion without losing task progress while still allowing reverse in remote mode.",
+      "p4.dd3.t": "Split power rails & safe OTA",
+      "p4.dd3.d": "Independent power for logic (<code>5 V</code> USB powerbank) and motors (<code>12 V</code> pack to the L298N driver with shared ground) prevents current-spike resets, paired with safe motor stop before flashing over Wi-Fi.",
+      "p4.sp1.k": "ROS 2 Topics & QoS",
+      "p4.sp1.v": "<code>/robot/pose</code>, <code>/robot/vel_izq/der</code>, <code>/robot/sonares</code> (<code>BEST_EFFORT</code>, 20 Hz) · <code>/robot/tarea</code> (<code>RELIABLE</code>) · <code>/cmd_vel</code> (<code>BEST_EFFORT</code> + 500 ms watchdog)",
+      "p4.sp2.k": "Hardware",
+      "p4.sp2.v": "ESP32 DevKitC · 2× JGA25-370 (12 V) geared motors w/ Hall encoders · L298N H-bridge driver · 3× US-016 ultrasonic sonars · differential chassis w/ caster wheel · 12 V battery pack + 5 V USB powerbank",
+      "p4.t2": "Wi-Fi OTA",
       "p4.t3": "PID Control",
 
       "sec2.eyebrow": "02 / OTHER PROJECTS",
@@ -123,6 +150,102 @@
     ES_HTML[el.dataset.i18nHtml] = el.innerHTML;
   });
 
+  const ROBOT_MEDIA = {
+    t8: {
+      type: "video",
+      src: "assets/video/robot-dif/t8-panel-web.mp4",
+      poster: "assets/img/robot-dif/t8-panel-web.jpg",
+      es: "<strong>T8 · Estación web offline (HTTP/SSE):</strong> teleoperación por joystick, <em>Teach &amp; Repeat</em>, retorno al origen, mapeo 2D en vivo y frenado de seguridad T6 (3× US-016) sobre el robot real.",
+      en: "<strong>T8 · Offline web control station (HTTP/SSE):</strong> joystick teleoperation, <em>Teach &amp; Repeat</em>, return-to-home, live 2D sonar mapping, and T6 obstacle safety braking (3× US-016) on the real robot."
+    },
+    t7: {
+      type: "video",
+      src: "assets/video/robot-dif/t7-ros2-carrot.mp4",
+      poster: "assets/img/robot-dif/t7-ros2-carrot.jpg",
+      es: "<strong>T7 · Follow the Carrot distribuido en ROS 2 Jazzy:</strong> nodo Python en PC leyendo <code>/robot/pose</code> a 20 Hz por micro-ROS y enviando <code>/cmd_vel</code> con watchdog de 500 ms.",
+      en: "<strong>T7 · Distributed ROS 2 Jazzy Follow the Carrot:</strong> Python PC node consuming <code>/robot/pose</code> at 20 Hz over micro-ROS and publishing <code>/cmd_vel</code> with a 500 ms watchdog."
+    },
+    t5: {
+      type: "video",
+      src: "assets/video/robot-dif/t5-esp32-carrot.mp4",
+      poster: "assets/img/robot-dif/t5-esp32-carrot.jpg",
+      es: "<strong>T5 · Follow the Carrot embebido en ESP32 (100 Hz):</strong> proyección sobre polilínea y anticipación <code>Ld = 0.20 m</code> cerrando un cuadrado de 1×1 m con telemetría <code>/robot/pose</code> en directo.",
+      en: "<strong>T5 · Onboard ESP32 Follow the Carrot (100 Hz):</strong> polyline projection with <code>Ld = 0.20 m</code> lookahead closing a 1×1 m square with live <code>/robot/pose</code> telemetry."
+    },
+    t3: {
+      type: "video",
+      src: "assets/video/robot-dif/t3-circulo.mp4",
+      poster: "assets/img/robot-dif/t3-circulo.jpg",
+      es: "<strong>T3 · Circunferencia R = 0.4 m en 10 s:</strong> reparto cinemático inverso (<code>v = 0.251 m/s</code>, <code>ω = 2π/10 rad/s</code>) cerrando en <code>(−0.009 m, 0.001 m, −0.7°)</code> con supervisión Wi-Fi a 20 Hz.",
+      en: "<strong>T3 · R = 0.4 m circle in 10 s:</strong> inverse kinematics split (<code>v = 0.251 m/s</code>, <code>ω = 2π/10 rad/s</code>) closing at <code>(−0.009 m, 0.001 m, −0.7°)</code> with 20 Hz Wi-Fi pose telemetry."
+    },
+    t4: {
+      type: "video",
+      src: "assets/video/robot-dif/t4-orientacion.mp4",
+      poster: "assets/img/robot-dif/t4-orientacion.jpg",
+      es: "<strong>T4 · Recta 2 m con control de orientación:</strong> perfil trapezoidal de velocidad y lazo de rumbo <code>v·max(0, cos eθ)</code> verificado con flexómetro físico sobre suelo real.",
+      en: "<strong>T4 · 2 m straight with heading control:</strong> trapezoidal velocity profile and heading loop <code>v·max(0, cos eθ)</code> verified against a physical tape measure on the floor."
+    },
+    pid: {
+      type: "image",
+      src: "assets/img/pid-response.png",
+      es: "<strong>Validación del PID discreto a 100 Hz:</strong> seguimiento de escalón y rechazo de perturbaciones de carga en ESP32 (0 % sobreimpulso) frente al modelo discreto en MATLAB/Simulink.",
+      en: "<strong>100 Hz discrete PID validation:</strong> step tracking and load-disturbance rejection on ESP32 (0% overshoot) compared against the discrete MATLAB/Simulink model."
+    }
+  };
+
+  let activeRobotMedia = "t8";
+  const robotVideo = document.getElementById("robotDemoVideo");
+  const robotImage = document.getElementById("robotDemoImage");
+  const robotCaption = document.getElementById("robotDemoCaption");
+  const robotTabs = document.querySelectorAll(".media-tab[data-media]");
+
+  function updateRobotCaption() {
+    if (!robotCaption) return;
+    const item = ROBOT_MEDIA[activeRobotMedia];
+    if (item) {
+      robotCaption.innerHTML = currentLang === "en" ? item.en : item.es;
+    }
+  }
+
+  function selectRobotMedia(key, autoplay = false) {
+    const item = ROBOT_MEDIA[key];
+    if (!item || !robotVideo || !robotImage) return;
+    activeRobotMedia = key;
+
+    robotTabs.forEach((tab) => {
+      const active = tab.dataset.media === key;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+
+    if (item.type === "video") {
+      robotImage.hidden = true;
+      robotVideo.hidden = false;
+      const source = robotVideo.querySelector("source");
+      if (source && source.getAttribute("src") !== item.src) {
+        robotVideo.pause();
+        source.setAttribute("src", item.src);
+        robotVideo.setAttribute("poster", item.poster);
+        robotVideo.load();
+      }
+      if (autoplay) {
+        robotVideo.play().catch(() => {});
+      }
+    } else {
+      robotVideo.pause();
+      robotVideo.hidden = true;
+      robotImage.setAttribute("src", item.src);
+      robotImage.hidden = false;
+    }
+
+    updateRobotCaption();
+  }
+
+  robotTabs.forEach((tab) => {
+    tab.addEventListener("click", () => selectRobotMedia(tab.dataset.media, true));
+  });
+
   let currentLang = "es";
 
   const langButtons = document.querySelectorAll(".lang-btn");
@@ -144,9 +267,11 @@
       el.innerHTML = lang === "en" && I18N.en[key] ? I18N.en[key] : ES_HTML[key];
     });
 
+    updateRobotCaption();
+
     const cvHref = lang === "en"
-      ? "assets/cv/JoseMariaLopez_CV_EN.pdf"
-      : "assets/cv/JoseMariaLopez_CV_ES.pdf";
+      ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=9"
+      : "assets/cv/JoseMariaLopez_CV_ES.pdf?v=9";
     document.querySelectorAll(".cv-download-link").forEach((link) => {
       link.setAttribute("href", cvHref);
     });

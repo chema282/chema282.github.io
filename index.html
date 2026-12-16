@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=6" />
+  <link rel="stylesheet" href="styles.css?v=9" />
 </head>
 <body>
   <header class="site-header">
@@ -56,7 +56,7 @@
         <div class="hero-actions">
           <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-primary" data-i18n="cta.email">Escribir correo</a>
           <button type="button" class="btn btn-secondary copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
-          <a href="assets/cv/JoseMariaLopez_CV_ES.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
+          <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=9" target="_blank" rel="noopener noreferrer" class="btn btn-secondary cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
           <div class="hero-links">
             <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="mono-link">GitHub ↗</a>
             <a href="https://www.linkedin.com/in/josemarialopezsanchez/" target="_blank" rel="noopener noreferrer" class="mono-link">LinkedIn ↗</a>
@@ -76,7 +76,7 @@
           </div>
           <div>
             <p class="strip-label" data-i18n="strip.tfg.label">TFG actual</p>
-            <p class="strip-value" data-i18n="strip.tfg.value">Navegación contextual (MAPIR)</p>
+            <p class="strip-value" data-i18n="strip.tfg.value">Navegación contextual</p>
             <p class="strip-sub" data-i18n="strip.tfg.sub">Robot Sancho · Nav2 · BT.CPP · IA</p>
           </div>
           <div>
@@ -101,14 +101,14 @@
           </div>
         </div>
 
-        <!-- PROYECTO 1: TFG SANCHO (MAPIR) -->
+        <!-- PROYECTO 1: TFG -->
         <article class="tfg-card">
           <div class="tfg-top">
             <div>
-              <p class="card-kicker" data-i18n="tfg.kicker">TRABAJO DE FIN DE GRADO · GRUPO MAPIR (UMA) · 2026–2027</p>
+              <p class="card-kicker" data-i18n="tfg.kicker">TRABAJO DE FIN DE GRADO · UNIVERSIDAD DE MÁLAGA · 2026–2027</p>
               <h3 class="card-title" data-i18n="tfg.title">TFG — Navegación robótica contextual con Behavior Trees e IA</h3>
               <p class="card-desc" data-i18n="tfg.desc">
-                Arquitectura de navegación contextual desarrollada sobre el robot móvil real Sancho del grupo de investigación MAPIR (UMA), combinando planificación clásica en ROS 2 Jazzy con percepción semántica e inteligencia artificial para entornos reales.
+                Arquitectura de navegación contextual en ROS 2 Jazzy que combina planificación clásica (Nav2) con percepción semántica e inteligencia artificial para entornos reales, desarrollada en simulación y orientada a su validación sobre el robot móvil Sancho.
               </p>
             </div>
             <span class="status-badge">
@@ -117,16 +117,10 @@
             </span>
           </div>
 
-          <!--
-          <div class="project-media">
-            <img src="assets/img/tfg-sancho.gif" alt="Navegación contextual sobre el robot móvil Sancho con ROS 2 Jazzy, Nav2 y BehaviorTree.CPP" loading="lazy" />
-          </div>
-          -->
-
           <div class="project-cols">
             <div>
-              <h4 class="col-title" data-i18n="tfg.c1.t">Plataforma real Sancho (MAPIR)</h4>
-              <p class="col-text" data-i18n-html="tfg.c1.d">Desarrollo e integración sobre el robot móvil real <strong>Sancho</strong> del grupo <strong>MAPIR (UMA)</strong>, con validación en simulación mediante <code>Gazebo Harmonic</code>.</p>
+              <h4 class="col-title" data-i18n="tfg.c1.t">Simulación y robot Sancho</h4>
+              <p class="col-text" data-i18n-html="tfg.c1.d">Desarrollo y pruebas en simulación mediante <code>Gazebo Harmonic</code>, con arquitectura desacoplada orientada a validación experimental sobre el robot móvil <strong>Sancho</strong> (UMA).</p>
             </div>
             <div>
               <h4 class="col-title" data-i18n="tfg.c2.t">Planificación y Behavior Trees</h4>
@@ -151,7 +145,144 @@
         </article>
 
         <div class="project-stack">
-          <!-- PROYECTO 2: ESCÁNER LIDAR 3D LOW-COST -->
+          <!-- PROYECTO 2: ROBOT MÓVIL DIFERENCIAL AUTÓNOMO — ESP32, FREERTOS Y MICRO-ROS -->
+          <article class="project-card" id="robot-diferencial">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p4.kicker">ROBÓTICA MÓVIL · ESP32 · FREERTOS · MICRO-ROS · UMA · 2026</p>
+                <h3 class="card-title" data-i18n="p4.title">Robot móvil diferencial autónomo — ESP32, FreeRTOS y micro-ROS</h3>
+                <p class="card-desc" data-i18n="p4.desc">
+                  Robot móvil diferencial real diseñado, calibrado y probado de extremo a extremo sobre ESP32, FreeRTOS y micro-ROS por Wi-Fi UDP. Integra doble control PID a 100 Hz, parada de seguridad con 3 sónares US-016, navegación Follow the Carrot embebida y en ROS 2 Jazzy, actualización inalámbrica OTA y estación web offline en tablet.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/robot-diferencial-esp32-microros" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-media project-media--stage">
+              <video
+                id="robotDemoVideo"
+                class="stage-video"
+                controls
+                muted
+                playsinline
+                preload="metadata"
+                poster="assets/img/robot-dif/t8-panel-web.jpg"
+                aria-label="Demostración del robot móvil diferencial en chasis real"
+              >
+                <source src="assets/video/robot-dif/t8-panel-web.mp4" type="video/mp4" />
+              </video>
+              <img
+                id="robotDemoImage"
+                class="stage-image"
+                src="assets/img/pid-response.png"
+                alt="Validación experimental del lazo PID discreto a 100 Hz en ESP32 frente al modelo en MATLAB/Simulink"
+                loading="lazy"
+                hidden
+              />
+            </div>
+
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist" aria-label="Demostraciones del robot diferencial">
+                <button type="button" class="media-tab is-active" role="tab" aria-selected="true" data-media="t8" data-i18n="p4.tab.t8">T8 · Panel Web</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="t7" data-i18n="p4.tab.t7">T7 · ROS 2 /cmd_vel</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="t5" data-i18n="p4.tab.t5">T5 · Cuadrado ESP32</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="t3" data-i18n="p4.tab.t3">T3 · Circunferencia</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="t4" data-i18n="p4.tab.t4">T4 · Rumbo 2 m</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-media="pid" data-i18n="p4.tab.pid">PID 100 Hz</button>
+              </div>
+              <p class="media-caption" id="robotDemoCaption" aria-live="polite" data-i18n-html="p4.cap.t8">
+                <strong>T8 · Estación web offline (HTTP/SSE):</strong> teleoperación por joystick, <em>Teach &amp; Repeat</em>, retorno al origen, mapeo 2D en vivo y frenado de seguridad T6 (3× US-016) sobre el robot real.
+              </p>
+            </div>
+
+            <div class="project-metrics">
+              <div>
+                <p class="strip-label" data-i18n="p4.m1.l">Precisión en suelo</p>
+                <p class="strip-value">1.99 m · −0.7°</p>
+                <p class="strip-sub" data-i18n="p4.m1.s">Recta 2 m (T1/T2) · cierre R = 0.4 m (T3)</p>
+              </div>
+              <div>
+                <p class="strip-label" data-i18n="p4.m2.l">Tiempo real</p>
+                <p class="strip-value">100 Hz / 20 Hz</p>
+                <p class="strip-sub" data-i18n="p4.m2.s">Doble PID Core 1 · telemetría micro-ROS UDP</p>
+              </div>
+              <div>
+                <p class="strip-label" data-i18n="p4.m3.l">Seguridad y OTA</p>
+                <p class="strip-value">3× US-016 · 500 ms</p>
+                <p class="strip-sub" data-i18n="p4.m3.s">Histéresis 30/35 cm · watchdog /cmd_vel</p>
+              </div>
+              <div>
+                <p class="strip-label" data-i18n="p4.m4.l">Estación web (T8)</p>
+                <p class="strip-value" data-i18n="p4.m4.v">Grabar · Volver a casa</p>
+                <p class="strip-sub" data-i18n="p4.m4.s">Joystick, repetir ruta y mapa 2D en vivo</p>
+              </div>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p4.c1.t">Control PID 100 Hz y FreeRTOS</h4>
+                <p class="col-text" data-i18n-html="p4.c1.d">Doble PID discreto en C++ sobre ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, 2× JGA25-370 con encoders Hall 4× 900 CPR, derivada filtrada + anti-windup) calibrado en suelo y frente a MATLAB/Simulink.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p4.c2.t">micro-ROS, OTA y seguridad</h4>
+                <p class="col-text" data-i18n-html="p4.c2.d">Telemetría Wi-Fi UDP a 20 Hz (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), carga de firmware OTA por Wi-Fi con parada segura, 3× US-016 en <code>Core 0</code> y <em>watchdog</em> <code>/cmd_vel</code> (500 ms).</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p4.c3.t">Navegación T1–T8 y panel web</h4>
+                <p class="col-text" data-i18n-html="p4.c3.d">Odometría y <em>Follow the Carrot</em> por proyección en polilínea (<code>Ld = 0.20 m</code>) en ESP32 y ROS 2 Python, más panel web offline en tablet (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, volver a casa y mapa 2D).</p>
+              </div>
+            </div>
+
+            <details class="tech-details">
+              <summary class="tech-summary">
+                <span data-i18n="p4.det.summary">Detalles técnicos, arquitectura ROS 2 y hardware</span>
+                <span class="tech-summary-icon" aria-hidden="true"></span>
+              </summary>
+              <div class="tech-details-body">
+                <div class="deepdive-grid">
+                  <div>
+                    <h5 class="col-title" data-i18n="p4.dd1.t">Follow the Carrot sobre polilínea</h5>
+                    <p class="col-text" data-i18n-html="p4.dd1.d">En lugar de apuntar directamente al siguiente vértice, se proyecta la posición del robot sobre el tramo activo y se desliza el objetivo <code>Ld = 0.20 m</code> a lo largo de la ruta, evitando giros bruscos y recorte de esquinas.</p>
+                  </div>
+                  <div>
+                    <h5 class="col-title" data-i18n="p4.dd2.t">Seguridad con sónares sin bloquear</h5>
+                    <p class="col-text" data-i18n-html="p4.dd2.d">Los 3 sónares frontales US-016 se leen en una tarea independiente (<code>Core 0</code>) con filtro de mediana e histéresis (<code>30/35 cm</code>). Ante un obstáculo el robot se detiene sin perder el progreso de la tarea y permite retroceder en modo remoto.</p>
+                  </div>
+                  <div>
+                    <h5 class="col-title" data-i18n="p4.dd3.t">Alimentación separada y OTA seguro</h5>
+                    <p class="col-text" data-i18n-html="p4.dd3.d">Alimentación independiente para la lógica (<code>5 V</code> por powerbank USB) y los motores (<code>12 V</code> al driver L298N con masa común) para evitar reinicios por picos de corriente, junto a parada segura de motores antes de actualizar por Wi-Fi.</p>
+                  </div>
+                </div>
+
+                <div class="mini-spec-table">
+                  <div class="mini-spec-row">
+                    <span class="mini-spec-key" data-i18n="p4.sp1.k">Topics ROS 2 &amp; QoS</span>
+                    <span class="mini-spec-val" data-i18n-html="p4.sp1.v"><code>/robot/pose</code>, <code>/robot/vel_izq/der</code>, <code>/robot/sonares</code> (<code>BEST_EFFORT</code>, 20 Hz) · <code>/robot/tarea</code> (<code>RELIABLE</code>) · <code>/cmd_vel</code> (<code>BEST_EFFORT</code> + watchdog 500 ms)</span>
+                  </div>
+                  <div class="mini-spec-row">
+                    <span class="mini-spec-key" data-i18n="p4.sp2.k">Hardware</span>
+                    <span class="mini-spec-val" data-i18n="p4.sp2.v">ESP32 DevKitC · 2× motorreductores JGA25-370 (12 V) con encoder Hall · driver puente en H L298N · 3× sónares ultrasónicos US-016 · chasis diferencial con rueda loca · portapilas 12 V + powerbank 5 V USB</span>
+                  </div>
+                </div>
+              </div>
+            </details>
+
+            <div class="tag-row">
+              <span class="tag">ESP32</span>
+              <span class="tag">FreeRTOS</span>
+              <span class="tag">C++</span>
+              <span class="tag">micro-ROS</span>
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">Python</span>
+              <span class="tag" data-i18n="p4.t2">OTA Wi-Fi</span>
+              <span class="tag" data-i18n="p4.t3">Control PID</span>
+              <span class="tag">MATLAB / Simulink</span>
+            </div>
+          </article>
+
+          <!-- PROYECTO 3: ESCÁNER LIDAR 3D LOW-COST -->
           <article class="project-card">
             <div class="card-top">
               <div>
@@ -196,7 +327,7 @@
             </div>
           </article>
 
-          <!-- PROYECTO 3: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
+          <!-- PROYECTO 4: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
           <article class="project-card">
             <div class="card-top">
               <div>
@@ -238,53 +369,6 @@
               <span class="tag">TurtleBot3</span>
               <span class="tag">LiDAR</span>
               <span class="tag">Force Feedback</span>
-            </div>
-          </article>
-
-          <!-- PROYECTO 4: ROBOT MÓVIL DIFERENCIAL AUTÓNOMO — ESP32, FREERTOS Y MICRO-ROS -->
-          <article class="project-card">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker" data-i18n="p4.kicker">ROBÓTICA MÓVIL · ESP32 · FREERTOS · MICRO-ROS · UMA</p>
-                <h3 class="card-title" data-i18n="p4.title">Robot móvil diferencial autónomo — ESP32, FreeRTOS y micro-ROS</h3>
-                <p class="card-desc" data-i18n="p4.desc">
-                  Arquitectura modular para robot móvil diferencial sobre ESP32 y FreeRTOS, con telemetría Wi-Fi UDP vía micro-ROS y navegación autónoma en ROS 2 Jazzy. Software T1–T8 validado en banco experimental y simulación (integración final en chasis pendiente).
-                </p>
-              </div>
-              <span class="status-badge">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span data-i18n="p4.status">En curso</span>
-              </span>
-            </div>
-
-            <div class="project-media">
-              <img src="assets/img/pid-response.png" alt="Validación experimental del lazo PID discreto a 100 Hz en ESP32 que impulsa el robot móvil diferencial, frente al modelo en MATLAB/Simulink" loading="lazy" />
-            </div>
-
-            <div class="project-cols">
-              <div>
-                <h4 class="col-title" data-i18n="p4.c1.t">Control PID 100 Hz y FreeRTOS</h4>
-                <p class="col-text" data-i18n-html="p4.c1.d">Doble PID discreto en C++ sobre ESP32 (<code>Core 1</code>, <code>vTaskDelayUntil</code>, encoders Hall 4× 900 CPR, derivada filtrada + anti-windup) validado frente a MATLAB/Simulink.</p>
-              </div>
-              <div>
-                <h4 class="col-title" data-i18n="p4.c2.t">micro-ROS, OTA y seguridad</h4>
-                <p class="col-text" data-i18n-html="p4.c2.d">Telemetría Wi-Fi UDP (<code>/robot/pose</code>, <code>/robot/vel_*</code>, <code>/robot/sonares</code>), <code>ArduinoOTA</code> con parada segura, 3 sónares no bloqueantes (<code>Core 0</code>) con histéresis y <em>watchdog</em> <code>/cmd_vel</code> (500 ms).</p>
-              </div>
-              <div>
-                <h4 class="col-title" data-i18n="p4.c3.t">Navegación y estación web</h4>
-                <p class="col-text" data-i18n-html="p4.c3.d">Odometría + <em>Follow the Carrot</em> en ESP32 y ROS 2 Python (7.500+ aserciones C++ con ASan/UBSan) y panel web offline para tablet (HTTP/SSE: joystick, <em>Teach &amp; Repeat</em>, waypoints y mapa 2D).</p>
-              </div>
-            </div>
-
-            <div class="tag-row">
-              <span class="tag">ESP32</span>
-              <span class="tag">FreeRTOS</span>
-              <span class="tag">C++</span>
-              <span class="tag">micro-ROS</span>
-              <span class="tag">ROS 2 Jazzy</span>
-              <span class="tag">ArduinoOTA</span>
-              <span class="tag" data-i18n="p4.t3">Control PID</span>
-              <span class="tag">MATLAB / Simulink</span>
             </div>
           </article>
         </div>
@@ -499,7 +583,7 @@
       <div class="footer-actions">
         <a href="mailto:josemarialopezsanchez23@gmail.com" class="btn btn-inverse" data-i18n="cta.email">Escribir correo</a>
         <button type="button" class="btn btn-inverse-ghost copy-email-btn" data-email="josemarialopezsanchez23@gmail.com" data-i18n="cta.copy">Copiar correo</button>
-        <a href="assets/cv/JoseMariaLopez_CV_ES.pdf" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
+        <a href="assets/cv/JoseMariaLopez_CV_ES.pdf?v=9" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost cv-download-link" data-i18n="cta.cv">Descargar CV (PDF)</a>
         <a href="https://www.linkedin.com/in/josemarialopezsanchez/" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">LinkedIn ↗</a>
         <a href="https://github.com/chema282" target="_blank" rel="noopener noreferrer" class="btn btn-inverse-ghost">GitHub ↗</a>
       </div>
@@ -514,6 +598,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=6"></script>
+  <script src="script.js?v=9"></script>
 </body>
 </html>
