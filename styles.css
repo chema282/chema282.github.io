@@ -255,6 +255,7 @@ code {
 .section {
   padding: 76px 0;
   border-top: 1px solid var(--border);
+  scroll-margin-top: 64px;
 }
 
 .section-header {
@@ -465,6 +466,7 @@ code {
   border: 1px solid var(--border);
   border-radius: var(--radius-md);
   padding: 24px 28px;
+  scroll-margin-top: 76px;
 }
 
 .project-media {
@@ -971,7 +973,7 @@ code {
 
 .stack-sep {
   color: var(--border-strong);
-  margin: 0 7px;
+  margin: 0 3px;
 }
 
 /* Inverted Contact Footer */
@@ -1118,10 +1120,32 @@ code {
     align-items: flex-start;
   }
 
-  .profile-strip,
-  .project-metrics {
+  .profile-strip {
     grid-template-columns: 1fr;
     gap: 14px;
+  }
+
+  .project-metrics {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px 14px;
+  }
+
+  .media-tabs {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 6px;
+  }
+
+  .media-tab {
+    width: 100%;
+    min-height: 36px;
+    padding: 6px 8px;
+    font-size: 10.5px;
+    text-align: center;
+  }
+
+  .header-inner {
+    gap: 10px;
   }
 
   .hero-links {
@@ -1132,5 +1156,11 @@ code {
     flex-direction: column;
     align-items: flex-start;
     gap: 6px;
+  }
+}
+
+@media (max-width: 460px) {
+  .brand-loc {
+    display: none;
   }
 }
