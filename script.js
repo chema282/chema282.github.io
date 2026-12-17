@@ -351,8 +351,8 @@
     updateRosgameCaption();
 
     const cvHref = lang === "en"
-      ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=11"
-      : "assets/cv/JoseMariaLopez_CV_ES.pdf?v=11";
+      ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=12"
+      : "assets/cv/JoseMariaLopez_CV_ES.pdf?v=12";
     document.querySelectorAll(".cv-download-link").forEach((link) => {
       link.setAttribute("href", cvHref);
     });
