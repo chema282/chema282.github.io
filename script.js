@@ -110,6 +110,19 @@
       "p5.c3.t": "IoT data logging (HTTPS)",
       "p5.c3.d": "Upon finishing each session, the ESP32 sends date, subject, and duration over Wi-Fi (<code>WiFiClientSecure</code> + <code>HTTPClient</code>) to Google Sheets via the Google Apps Script API.",
 
+      "p6.kicker": "AUTONOMOUS ROBOTICS · ROS 2 JAZZY · COPPELIASIM · UMA · 2026",
+      "p6.title": "Autonomous Navigation & Multi-Robot Combat — Crono Bot & Bot Royale",
+      "p6.desc": "Two purely reactive Python agents for ROS 2 Jazzy and CoppeliaSim (CyPR team project, UMA): high-speed coin collection with 20 Hz inertial pose prediction and 2D LiDAR wall-following, plus multi-robot combat powered by a prioritized FSM and artificial potential fields.",
+      "p6.tab.cronobot": "Crono Bot · racer.py",
+      "p6.tab.botroyale": "Bot Royale · warrior.py",
+      "p6.cap.cronobot": "<strong>Crono Bot (<code>racer.py</code>, 20 Hz):</strong> 9-sector 2D LiDAR reactive navigation, automatic wall-following, inertial pose prediction between 1 Hz scene updates, and distance-aware battery management with pre-orientation on the charger.",
+      "p6.c1.t": "2D LiDAR & wall-following",
+      "p6.c1.d": "Purely reactive navigation in <code>racer.py</code>: 9 frontal LiDAR sectors with a 3-sector safety window, PD angular damping with lateral repulsion, and automatic wall-following transitions.",
+      "p6.c2.t": "Inertial prediction & battery",
+      "p6.c2.d": "20 Hz dead-reckoning of <code>(x, y, γ)</code> with a first-order inertia filter (<code>α = 0.15</code>) bridging <code>1 Hz</code> global pose updates, paired with a dynamic distance-based charging threshold.",
+      "p6.c3.t": "Combat FSM & APF (Bot Royale)",
+      "p6.c3.d": "Prioritized state machine in <code>warrior.py</code> (<code>RECHARGE</code>, <code>BERSERK</code>, <code>EVADE</code>, <code>ATTACK</code>, <code>LOOT</code>, <code>EXPLORE</code>), LiDAR artificial potential fields, persistent charger memory, and anti-stuck recovery.",
+
       "sec2.eyebrow": "02 / OTHER PROJECTS",
       "sec2.title": "Industrial automation, hardware, and engineering tooling",
 
@@ -208,7 +221,7 @@
   const robotVideo = document.getElementById("robotDemoVideo");
   const robotImage = document.getElementById("robotDemoImage");
   const robotCaption = document.getElementById("robotDemoCaption");
-  const robotTabs = document.querySelectorAll(".media-tab[data-media]");
+  const robotTabs = document.querySelectorAll("#robot-diferencial .media-tab[data-media]");
 
   function updateRobotCaption() {
     if (!robotCaption) return;
@@ -256,6 +269,63 @@
     tab.addEventListener("click", () => selectRobotMedia(tab.dataset.media, true));
   });
 
+  const ROSGAME_MEDIA = {
+    cronobot: {
+      src: "assets/video/rosgame/cronobot-demo.mp4",
+      poster: "assets/img/rosgame/cronobot-demo.jpg",
+      es: "<strong>Crono Bot (<code>racer.py</code>, 20 Hz):</strong> navegación reactiva en 9 sectores LiDAR, seguidor de pared automático, predicción inercial entre lecturas de escena a 1 Hz y gestión dinámica de batería con pre-orientación en cargador.",
+      en: "<strong>Crono Bot (<code>racer.py</code>, 20 Hz):</strong> 9-sector 2D LiDAR reactive navigation, automatic wall-following, inertial pose prediction between 1 Hz scene updates, and distance-aware battery management with pre-orientation on the charger."
+    },
+    botroyale: {
+      src: "assets/video/rosgame/botroyale-demo.mp4",
+      poster: "assets/img/rosgame/botroyale-demo.jpg",
+      es: "<strong>Bot Royale (<code>warrior.py</code>, 10 Hz · <em>self-play</em>):</strong> combate autónomo multi-robot mediante FSM priorizada, campos de potencial artificiales sobre LiDAR, recogida de <em>power-ups</em>, memoria de cargadores y maniobras de embestida.",
+      en: "<strong>Bot Royale (<code>warrior.py</code>, 10 Hz · <em>self-play</em>):</strong> autonomous multi-robot combat via prioritized FSM, LiDAR artificial potential fields, power-up looting, persistent charger memory, and ram-and-retreat maneuvers."
+    }
+  };
+
+  let activeRosgameMedia = "cronobot";
+  const rosgameVideo = document.getElementById("rosgameDemoVideo");
+  const rosgameCaption = document.getElementById("rosgameDemoCaption");
+  const rosgameTabs = document.querySelectorAll("#rosgame-bots .media-tab[data-rosgame-media]");
+
+  function updateRosgameCaption() {
+    if (!rosgameCaption) return;
+    const item = ROSGAME_MEDIA[activeRosgameMedia];
+    if (item) {
+      rosgameCaption.innerHTML = currentLang === "en" ? item.en : item.es;
+    }
+  }
+
+  function selectRosgameMedia(key, autoplay = false) {
+    const item = ROSGAME_MEDIA[key];
+    if (!item || !rosgameVideo) return;
+    activeRosgameMedia = key;
+
+    rosgameTabs.forEach((tab) => {
+      const active = tab.dataset.rosgameMedia === key;
+      tab.classList.toggle("is-active", active);
+      tab.setAttribute("aria-selected", String(active));
+    });
+
+    const source = rosgameVideo.querySelector("source");
+    if (source && source.getAttribute("src") !== item.src) {
+      rosgameVideo.pause();
+      source.setAttribute("src", item.src);
+      rosgameVideo.setAttribute("poster", item.poster);
+      rosgameVideo.load();
+    }
+    if (autoplay) {
+      rosgameVideo.play().catch(() => {});
+    }
+
+    updateRosgameCaption();
+  }
+
+  rosgameTabs.forEach((tab) => {
+    tab.addEventListener("click", () => selectRosgameMedia(tab.dataset.rosgameMedia, true));
+  });
+
   let currentLang = "es";
 
   const langButtons = document.querySelectorAll(".lang-btn");
@@ -278,6 +348,7 @@
     });
 
     updateRobotCaption();
+    updateRosgameCaption();
 
     const cvHref = lang === "en"
       ? "assets/cv/JoseMariaLopez_CV_EN.pdf?v=11"

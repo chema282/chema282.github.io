@@ -428,6 +428,72 @@
               <span class="tag">Force Feedback</span>
             </div>
           </article>
+
+          <!-- PROYECTO 6: NAVEGACIÓN AUTÓNOMA Y COMBATE MULTI-ROBOT — CRONO BOT & BOT ROYALE -->
+          <article class="project-card" id="rosgame-bots">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p6.kicker">ROBÓTICA AUTÓNOMA · ROS 2 JAZZY · COPPELIASIM · UMA · 2026</p>
+                <h3 class="card-title" data-i18n="p6.title">Navegación autónoma y combate multi-robot — Crono Bot &amp; Bot Royale</h3>
+                <p class="card-desc" data-i18n="p6.desc">
+                  Dos agentes autónomos reactivos en Python para ROS 2 Jazzy y CoppeliaSim (proyecto en equipo de CyPR, UMA): recolección de monedas a alta velocidad con predicción inercial de pose y seguidor de pared en LiDAR 2D, y combate multi-robot con máquina de estados jerárquica y campos de potencial artificiales.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/rosgame-cronobot-botroyale-ros2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+              </div>
+            </div>
+
+            <div class="project-media project-media--stage">
+              <video
+                id="rosgameDemoVideo"
+                class="stage-video"
+                controls
+                muted
+                playsinline
+                webkit-playsinline
+                preload="none"
+                poster="assets/img/rosgame/cronobot-demo.jpg"
+                aria-label="Demostración de los agentes autónomos Crono Bot y Bot Royale en CoppeliaSim"
+              >
+                <source src="assets/video/rosgame/cronobot-demo.mp4" type="video/mp4" />
+              </video>
+            </div>
+
+            <div class="media-bar">
+              <div class="media-tabs" role="tablist" aria-label="Demostraciones de Crono Bot y Bot Royale">
+                <button type="button" class="media-tab is-active" role="tab" aria-selected="true" data-rosgame-media="cronobot" data-i18n="p6.tab.cronobot">Crono Bot · racer.py</button>
+                <button type="button" class="media-tab" role="tab" aria-selected="false" data-rosgame-media="botroyale" data-i18n="p6.tab.botroyale">Bot Royale · warrior.py</button>
+              </div>
+              <p class="media-caption" id="rosgameDemoCaption" aria-live="polite" data-i18n-html="p6.cap.cronobot">
+                <strong>Crono Bot (<code>racer.py</code>, 20 Hz):</strong> navegación reactiva en 9 sectores LiDAR, seguidor de pared automático, predicción inercial entre lecturas de escena a 1 Hz y gestión dinámica de batería con pre-orientación en cargador.
+              </p>
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p6.c1.t">LiDAR 2D + seguidor de pared</h4>
+                <p class="col-text" data-i18n-html="p6.c1.d">Navegación puramente reactiva en <code>racer.py</code>: 9 sectores frontales con ventana de seguridad de 3 sectores, control PD angular con repulsión lateral y conmutación automática a seguidor de pared.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p6.c2.t">Predicción inercial y batería</h4>
+                <p class="col-text" data-i18n-html="p6.c2.d">Integración de pose <code>(x, y, γ)</code> a <code>20 Hz</code> con filtro de inercia (<code>α = 0.15</code>) frente a actualizaciones globales de <code>1 Hz</code>, más umbral dinámico de recarga según distancia al cargador.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p6.c3.t">FSM de combate y APF (Bot Royale)</h4>
+                <p class="col-text" data-i18n-html="p6.c3.d">Máquina de estados priorizada en <code>warrior.py</code> (<code>RECHARGE</code>, <code>BERSERK</code>, <code>EVADE</code>, <code>ATTACK</code>, <code>LOOT</code>, <code>EXPLORE</code>), campos de potencial sobre LiDAR, memoria de cargadores y escape anti-atasco.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">Python</span>
+              <span class="tag">CoppeliaSim</span>
+              <span class="tag">LiDAR 2D</span>
+              <span class="tag">FSM</span>
+              <span class="tag">Potential Fields</span>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -541,7 +607,7 @@
           <div class="stack-row">
             <p class="stack-cat" data-i18n="st.c1">Robótica y percepción</p>
             <p class="stack-items">
-              ROS 2 (Jazzy) <span class="stack-sep">/</span> Nav2 <span class="stack-sep">/</span> BehaviorTree.CPP <span class="stack-sep">/</span> Groot2 <span class="stack-sep">/</span> Gazebo Harmonic <span class="stack-sep">/</span> micro-ROS <span class="stack-sep">/</span> OpenCV <span class="stack-sep">/</span> YOLO <span class="stack-sep">/</span> MediaPipe
+              ROS 2 (Jazzy) <span class="stack-sep">/</span> Nav2 <span class="stack-sep">/</span> BehaviorTree.CPP <span class="stack-sep">/</span> Groot2 <span class="stack-sep">/</span> Gazebo Harmonic <span class="stack-sep">/</span> CoppeliaSim <span class="stack-sep">/</span> micro-ROS <span class="stack-sep">/</span> OpenCV <span class="stack-sep">/</span> YOLO <span class="stack-sep">/</span> MediaPipe
             </p>
           </div>
           <div class="stack-row">
@@ -655,6 +721,6 @@
     </div>
   </footer>
 
-  <script src="script.js?v=12"></script>
+  <script src="script.js?v=13"></script>
 </body>
 </html>
