@@ -384,52 +384,7 @@
             </div>
           </article>
 
-          <!-- PROYECTO 5: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
-          <article class="project-card">
-            <div class="card-top">
-              <div>
-                <p class="card-kicker" data-i18n="p3.kicker">ROBÓTICA · ROS 2 JAZZY · C++ · 2026</p>
-                <h3 class="card-title" data-i18n="p3.title">Supervisor de seguridad háptico — TurtleBot3</h3>
-                <p class="card-desc" data-i18n="p3.desc">
-                  Nodo supervisor en C++ para ROS 2 que monitoriza un TurtleBot3 teleoperado con mando físico de PS4 en Gazebo, detiene el robot ante colisión inminente y devuelve retroalimentación háptica por USB.
-                </p>
-              </div>
-              <div class="card-actions">
-                <a href="https://github.com/chema282/freno-emergencia-feedback-ros2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
-                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7502999513167552512/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
-              </div>
-            </div>
-
-            <div class="project-media">
-              <img src="assets/img/turtlebot3-supervisor.gif" alt="Supervisor de seguridad háptico en ROS 2 y Gazebo sobre TurtleBot3" loading="lazy" />
-            </div>
-
-            <div class="project-cols">
-              <div>
-                <h4 class="col-title" data-i18n="p3.c1.t">Procesamiento LiDAR</h4>
-                <p class="col-text" data-i18n-html="p3.c1.d">Suscripción a <code>/scan</code> (<code>LaserScan</code>, <code>SensorDataQoS</code>) filtrando el cono frontal (<code>±15°</code>) con validación <code>NaN/Inf</code> frente a falsos positivos.</p>
-              </div>
-              <div>
-                <h4 class="col-title" data-i18n="p3.c2.t">Override sobre /cmd_vel</h4>
-                <p class="col-text" data-i18n-html="p3.c2.d">Intercepción de <code>/mando_vel</code> → <code>/cmd_vel</code> con frenado autónomo ante obstáculo y <em>watchdog</em> por <em>timeout</em> de escaneo.</p>
-              </div>
-              <div>
-                <h4 class="col-title" data-i18n="p3.c3.t">Histéresis háptica PS4</h4>
-                <p class="col-text" data-i18n-html="p3.c3.d">Máquina de estados con histéresis (<code>0.55 m / 0.60 m</code>) para gobernar la vibración USB del mando sin saturar el bus.</p>
-              </div>
-            </div>
-
-            <div class="tag-row">
-              <span class="tag">ROS 2 Jazzy</span>
-              <span class="tag">C++</span>
-              <span class="tag">Gazebo</span>
-              <span class="tag">TurtleBot3</span>
-              <span class="tag">LiDAR</span>
-              <span class="tag">Force Feedback</span>
-            </div>
-          </article>
-
-          <!-- PROYECTO 6: NAVEGACIÓN AUTÓNOMA Y COMBATE MULTI-ROBOT — CRONO BOT & BOT ROYALE -->
+          <!-- PROYECTO 5: NAVEGACIÓN AUTÓNOMA Y COMBATE MULTI-ROBOT — CRONO BOT & BOT ROYALE -->
           <article class="project-card" id="rosgame-bots">
             <div class="card-top">
               <div>
@@ -492,6 +447,51 @@
               <span class="tag">LiDAR 2D</span>
               <span class="tag">FSM</span>
               <span class="tag">Potential Fields</span>
+            </div>
+          </article>
+
+          <!-- PROYECTO 6: SUPERVISOR DE SEGURIDAD HÁPTICO — TURTLEBOT3 -->
+          <article class="project-card">
+            <div class="card-top">
+              <div>
+                <p class="card-kicker" data-i18n="p3.kicker">ROBÓTICA · ROS 2 JAZZY · C++ · 2026</p>
+                <h3 class="card-title" data-i18n="p3.title">Supervisor de seguridad háptico — TurtleBot3</h3>
+                <p class="card-desc" data-i18n="p3.desc">
+                  Nodo supervisor en C++ para ROS 2 que monitoriza un TurtleBot3 teleoperado con mando físico de PS4 en Gazebo, detiene el robot ante colisión inminente y devuelve retroalimentación háptica por USB.
+                </p>
+              </div>
+              <div class="card-actions">
+                <a href="https://github.com/chema282/freno-emergencia-feedback-ros2" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">GitHub ↗</a>
+                <a href="https://www.linkedin.com/feed/update/urn:li:activity:7502999513167552512/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm">LinkedIn ↗</a>
+              </div>
+            </div>
+
+            <div class="project-media">
+              <img src="assets/img/turtlebot3-supervisor.gif" alt="Supervisor de seguridad háptico en ROS 2 y Gazebo sobre TurtleBot3" loading="lazy" />
+            </div>
+
+            <div class="project-cols">
+              <div>
+                <h4 class="col-title" data-i18n="p3.c1.t">Procesamiento LiDAR</h4>
+                <p class="col-text" data-i18n-html="p3.c1.d">Suscripción a <code>/scan</code> (<code>LaserScan</code>, <code>SensorDataQoS</code>) filtrando el cono frontal (<code>±15°</code>) con validación <code>NaN/Inf</code> frente a falsos positivos.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p3.c2.t">Override sobre /cmd_vel</h4>
+                <p class="col-text" data-i18n-html="p3.c2.d">Intercepción de <code>/mando_vel</code> → <code>/cmd_vel</code> con frenado autónomo ante obstáculo y <em>watchdog</em> por <em>timeout</em> de escaneo.</p>
+              </div>
+              <div>
+                <h4 class="col-title" data-i18n="p3.c3.t">Histéresis háptica PS4</h4>
+                <p class="col-text" data-i18n-html="p3.c3.d">Máquina de estados con histéresis (<code>0.55 m / 0.60 m</code>) para gobernar la vibración USB del mando sin saturar el bus.</p>
+              </div>
+            </div>
+
+            <div class="tag-row">
+              <span class="tag">ROS 2 Jazzy</span>
+              <span class="tag">C++</span>
+              <span class="tag">Gazebo</span>
+              <span class="tag">TurtleBot3</span>
+              <span class="tag">LiDAR</span>
+              <span class="tag">Force Feedback</span>
             </div>
           </article>
         </div>
